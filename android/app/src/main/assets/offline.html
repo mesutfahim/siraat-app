@@ -1,0 +1,1679 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>সীরাতে খলীফাতুল উমাম</title>
+<meta name="description" content="সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার সীরাত মুবারক ভিত্তিক প্রশ্নোত্তর চ্যাটবট">
+<meta name="theme-color" content="#6E1428">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="সীরাতে খলীফাতুল উমাম">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js" defer></script>
+<style>
+:root{
+  --font:'Noto Sans Bengali',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Nirmala UI',sans-serif;
+  --accent:#7A162E;
+  --accent-2:#982242;
+  --gold:#C89B3C;
+  --gold-soft:rgba(200,155,60,.48);
+  --user:#7A162E;
+  --bg:#FAF6F0;
+  --bgg:#FAF6F0;
+  --side:#F4EDE3;
+  --card:#FFFFFF;
+  --field:#FFFFFF;
+  --line:#E6D9C7;
+  --mut:#6E545A;
+  --onacc:#FFFFFF;
+  --ink:#241216;
+  --dot:#4ADE80;
+  --gr:linear-gradient(135deg,#5C0E20 0%,#7A162E 52%,#962140 100%);
+  --chead:linear-gradient(135deg,#4A0B1A 0%,#6E1428 52%,#8B1E3D 100%);
+  --hink:#FAF6F0;
+  --head:linear-gradient(135deg,#4A0B1A 0%,#6E1428 52%,#8B1E3D 100%);
+  --sh:0 2px 12px rgba(74,11,26,.07),0 1px 3px rgba(74,11,26,.04);
+  --sh-strong:0 8px 22px -6px rgba(74,11,26,.36);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px)
+}
+:root[data-theme="dark"]{
+  --accent:#E0B25B;
+  --accent-2:#F0C97A;
+  --gold:#E5B964;
+  --gold-soft:rgba(229,185,100,.45);
+  --user:#871C36;
+  --bg:#130A0D;
+  --bgg:#130A0D;
+  --side:#1A0D11;
+  --card:#1F1015;
+  --field:#170B0F;
+  --line:#382028;
+  --mut:#BCA2A9;
+  --onacc:#FFFFFF;
+  --ink:#F6EEE8;
+  --dot:#4ADE80;
+  --gr:linear-gradient(135deg,#6E1428 0%,#8E1E3A 55%,#A42848 100%);
+  --chead:linear-gradient(135deg,#2B0811 0%,#4E0F1F 55%,#6A152B 100%);
+  --hink:#FAF3EC;
+  --head:linear-gradient(135deg,#2B0811 0%,#4E0F1F 55%,#6A152B 100%);
+  --sh:0 10px 28px rgba(0,0,0,.42);
+  --sh-strong:0 10px 26px rgba(0,0,0,.50);
+  color-scheme:dark
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;height:100dvh;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{
+  margin:0;height:100%;height:100dvh;display:flex;flex-direction:column;
+  background:var(--bgg,var(--bg));color:var(--ink);
+  font-family:var(--font);overflow:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--chead);z-index:10}
+button,input,textarea,select{font-family:var(--font);font-size:inherit;color:inherit}
+button,label.btn{touch-action:manipulation}
+
+/* ================= MAIN APP SHELL ================= */
+#app{flex:1;min-height:0;display:flex;width:100%;max-width:100vw;overflow:hidden}
+main{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;position:relative;background:var(--bg)}
+
+/* Header */
+#top{
+  flex:none;min-height:62px;position:relative;z-index:3;
+  box-shadow:var(--sh-strong);
+  border-bottom:2px solid var(--gold);
+  background:var(--chead);color:var(--hink,#fff);
+  display:flex;align-items:center;gap:10px;padding:6px 14px
+}
+#top .ic{
+  width:40px;height:40px;border:0;background:transparent;color:var(--hink,#fff);
+  border-radius:10px;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;flex:none;transition:background .15s
+}
+#top .ic:hover{background:rgba(255,255,255,.14)}
+#top .t{font-size:18.5px;font-weight:700;line-height:1.28;letter-spacing:.1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ht{min-width:0;flex:1}
+.onl{display:flex;align-items:center;gap:7px;font-size:12.5px;line-height:1.3;color:var(--hink,#fff);opacity:.92}
+.onl i{width:8.5px;height:8.5px;border-radius:50%;background:var(--dot,#4ADE80);box-shadow:0 0 0 2px rgba(255,255,255,.85),0 0 8px var(--dot,#4ADE80);flex:none}
+.onl span{min-width:0;max-width:48vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.onl span:empty{display:none}
+
+/* Sidebar */
+#bd{display:none}
+#app.fold aside{width:0;padding-left:0;padding-right:0;border-right:0}
+aside{
+  width:274px;flex:none;background:var(--side);border-right:1px solid var(--line);
+  color:var(--ink);padding:14px 10px;display:flex;flex-direction:column;gap:3px;
+  overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  transition:width .22s ease,padding .22s ease
+}
+.brand{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 8px 16px;text-align:center}
+.med{
+  width:70px;height:70px;border-radius:20px;background:var(--gr);
+  border:2px solid var(--gold);
+  box-shadow:0 10px 24px -6px rgba(74,11,26,.42);
+  display:flex;align-items:center;justify-content:center;flex:none
+}
+.med svg{width:36px;height:36px;stroke:#FAF6F0}
+.bt{font-size:20px;font-weight:700;line-height:1.3;color:var(--ink)}
+.bs{font-size:13px;line-height:1.5;color:var(--accent);max-width:220px;margin-top:-4px;font-weight:500}
+.sb{
+  display:flex;align-items:center;gap:10px;width:100%;min-height:38px;border:0;
+  background:transparent;color:var(--ink);border-radius:10px;padding:6px 10px;
+  font-size:14.5px;font-weight:500;cursor:pointer;white-space:nowrap;flex:none;text-align:left;
+  transition:background .15s
+}
+.sb svg{width:18px;height:18px;flex:none;color:var(--accent)}
+.sb:hover,.hit .t:hover{background:color-mix(in srgb,var(--accent) 11%,transparent)}
+.lbl{font-size:12.5px;font-weight:600;color:var(--mut);padding:12px 10px 4px;white-space:nowrap}
+.hs{
+  min-height:38px;width:100%;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:10px;padding:0 12px;font-size:14.5px;flex:none;margin:2px 0;outline:none
+}
+.hs:focus{border-color:var(--accent)}
+.hs::placeholder{color:var(--mut)}
+.fs{justify-content:space-between;cursor:default}
+.fs button{
+  min-width:34px;min-height:30px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink);border-radius:7px;font-size:13px;font-weight:600;cursor:pointer
+}
+.fs button:hover{border-color:var(--accent);color:var(--accent)}
+#hl{flex:none;min-height:0;display:flex;flex-direction:column;gap:2px}
+.hit{display:flex;align-items:center;gap:4px}
+.hit .t{
+  flex:1;min-width:0;text-align:left;min-height:36px;border:0;background:transparent;
+  color:var(--ink);border-radius:9px;padding:0 10px;font-size:14.5px;cursor:pointer;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap
+}
+.hit .t::before{content:"";display:inline-block;width:6.5px;height:6.5px;border-radius:50%;background:var(--gold);margin-right:9px;vertical-align:middle}
+.hit.cur .t{background:color-mix(in srgb,var(--accent) 13%,transparent);border-left:3px solid var(--gold);font-weight:600}
+.hit .x{width:30px;height:36px;border:0;background:transparent;color:var(--mut);font-size:17px;cursor:pointer;flex:none;border-radius:8px}
+.hit .x:hover{background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent)}
+.hn{font-size:13.5px;color:var(--mut);padding:6px 10px;white-space:nowrap}
+.sep{height:1px;background:var(--line);margin:auto 6px 8px;flex:none}
+.fl{flex:1}
+.fb{display:flex;gap:6px;margin-right:4px}
+
+/* Chat Area */
+#msgs{flex:1;min-height:0;overflow-y:auto;padding:24px 16px 12px;scroll-behavior:smooth;background:var(--bg);-webkit-overflow-scrolling:touch}
+#wrap{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.m{
+  max-width:86%;padding:13px 18px;font-size:var(--fs,17.5px);line-height:1.78;
+  white-space:pre-wrap;overflow-wrap:anywhere
+}
+.bot{
+  align-self:flex-start;
+  box-shadow:0 4px 16px rgba(74,11,26,.07),0 1px 3px rgba(74,11,26,.04);
+  background:var(--card);
+  border:1px solid var(--line);
+  border-left:4px solid var(--gold);
+  border-radius:6px 18px 18px 8px
+}
+.user{
+  align-self:flex-end;background:var(--gr);color:var(--onacc);
+  border:1px solid rgba(229,185,100,.34);
+  box-shadow:0 6px 18px -6px rgba(74,11,26,.40);
+  border-radius:18px 6px 18px 18px
+}
+.wait{color:var(--mut)}
+.typing-dots{display:inline-flex;gap:5px;align-items:center;padding:4px 2px}
+.typing-dots i{width:7px;height:7px;border-radius:50%;background:var(--accent);opacity:.35;animation:tdot 1.2s infinite ease-in-out}
+.typing-dots i:nth-child(2){animation-delay:.2s}
+.typing-dots i:nth-child(3){animation-delay:.4s}
+@keyframes tdot{0%,80%,100%{opacity:.3;transform:scale(.85)}40%{opacity:1;transform:scale(1.15)}}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--accent);margin-left:3px;vertical-align:-0.15em;animation:blink .85s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.fu{align-self:flex-start;display:flex;flex-wrap:wrap;gap:8px;max-width:94%;animation:fadeUp .24s ease-out}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fu button{
+  min-height:40px;border:1px solid var(--gold-soft);
+  background:var(--card);color:var(--accent);border-radius:22px;padding:7px 15px;
+  font-size:14px;font-weight:500;cursor:pointer;text-align:left;line-height:1.4;
+  box-shadow:0 2px 6px rgba(74,11,26,.05);transition:background .15s,border-color .15s,transform .1s
+}
+.fu button:hover{background:color-mix(in srgb,var(--gold) 14%,var(--card));border-color:var(--gold)}
+.fu button:active{transform:scale(.98)}
+
+/* Input Bar */
+#bar{flex:none;max-width:780px;width:100%;margin:0 auto;padding:8px 16px 14px;background:var(--bg)}
+#row{display:flex;gap:10px;align-items:center}
+#q{
+  flex:1;min-width:0;min-height:50px;border:1.5px solid color-mix(in srgb,var(--gold) 52%,var(--line));
+  border-radius:26px;padding:0 20px;font-size:16px;background:var(--field);color:var(--ink);
+  outline:none;box-shadow:0 2px 10px rgba(74,11,26,.05);transition:border-color .15s,box-shadow .15s
+}
+#q:focus{border-color:var(--gold);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 22%,transparent)}
+#q::placeholder{color:var(--mut)}
+#send,.pri{
+  min-height:44px;border:0;border-radius:12px;background:var(--gr);color:var(--onacc);
+  font-size:14.5px;font-weight:600;padding:10px 18px;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  max-width:100%;white-space:normal;text-align:center;line-height:1.35;
+  box-shadow:0 4px 14px -4px rgba(74,11,26,.38);transition:opacity .15s,transform .1s
+}
+.pri:active{transform:scale(.99)}
+#send{width:50px;height:50px;padding:0;border-radius:50%;flex:none;border:1.5px solid rgba(229,185,100,.62);box-shadow:0 6px 16px -4px rgba(74,11,26,.44)}
+#send.stop{background:#B83227;color:#fff}
+#send:disabled,.pri:disabled{opacity:.5;cursor:not-allowed}
+.note{font-size:12.5px;color:var(--mut);text-align:center;margin-top:8px}
+
+/* ================= PASSWORD GATE ================= */
+#gate{position:fixed;inset:0;background:rgba(22,6,10,.56);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;z-index:40;padding:16px}
+.gb{
+  width:min(370px,100%);box-shadow:0 20px 44px rgba(0,0,0,.28);background:var(--card);
+  border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px
+}
+.gb label{font-size:15.5px;font-weight:700;color:var(--ink)}
+.gb input{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;background:var(--field);color:var(--ink);outline:none;width:100%}
+.gb input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+.gb .r{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gb .r button{width:100%;min-height:44px}
+
+/* ================= FULLSCREEN OVERLAYS (ADMIN PANEL & HISTORY) ================= */
+/* Key architectural fix: Fixed header (.ah) + Fixed nav (.anav) with flex:none, and dedicated scrollable body (.pbody) with flex:1; min-height:0; overflow-y:auto */
+#panel,#hall{
+  position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:100vw;
+  background:var(--bg);z-index:30;display:flex;flex-direction:column;overflow:hidden
+}
+.ah{
+  flex:none;background:var(--head);color:var(--hink,#fff);
+  padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  font-size:18px;width:100%;
+  box-shadow:0 4px 14px -4px rgba(74,11,26,.35);
+  border-bottom:2px solid var(--gold);
+  z-index:5
+}
+.ah b{flex:1;min-width:0;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.ah button{
+  flex:none;white-space:nowrap;min-height:38px;padding:6px 14px;border-radius:10px;
+  border:1px solid rgba(250,246,240,.35);background:rgba(255,255,255,.14);
+  color:#FAF6F0;font-size:14px;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px
+}
+.ah button:hover{background:rgba(255,255,255,.24)}
+
+/* Admin Quick-Jump Navigation Bar (Visible on Mobile & Tablet, never collapses!) */
+.anav{
+  flex:none;display:none;width:100%;background:var(--card);
+  border-bottom:1px solid var(--line);padding:10px 14px;
+  gap:8px;z-index:4;box-shadow:0 2px 8px rgba(74,11,26,.04)
+}
+.anav button{
+  display:flex;align-items:center;justify-content:center;
+  min-height:40px;padding:8px 10px;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);
+  color:var(--ink);font-size:13.5px;font-weight:600;line-height:1.25;
+  text-align:center;cursor:pointer;white-space:normal;word-break:keep-all;
+  transition:background .15s,color .15s,border-color .15s
+}
+.anav button:hover{border-color:var(--accent);color:var(--accent)}
+.anav button.act{background:var(--gr);color:#FFFFFF;border-color:var(--gold);box-shadow:0 3px 10px -3px rgba(74,11,26,.4)}
+
+/* Scrollable body inside Admin Panel & History */
+.pbody{
+  position:relative;flex:1;min-height:0;width:100%;overflow-y:auto;overflow-x:hidden;
+  -webkit-overflow-scrolling:touch;
+  padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))
+}
+
+/* Admin Cards Grid */
+.ab{
+  max-width:1180px;width:100%;margin:0 auto;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;padding:20px
+}
+.card{
+  box-shadow:var(--sh);background:var(--card);border:1px solid var(--line);
+  border-top:3px solid var(--gold);
+  border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:11px;
+  min-width:0;max-width:100%;overflow-wrap:anywhere
+}
+.card h2{margin:0 0 2px;font-size:17.5px;font-weight:700;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;line-height:1.35;color:var(--ink)}
+.card h3{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--accent)}
+.card label:not(.btn){font-size:14px;font-weight:600;line-height:1.45;color:var(--ink)}
+.card input,.card textarea{
+  border:1px solid var(--line);border-radius:11px;padding:10px 13px;font-size:15.5px;
+  background:var(--field);color:var(--ink);width:100%;max-width:100%;min-width:0;outline:none;
+  transition:border-color .15s,box-shadow .15s
+}
+.card input:focus,.card textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+.card textarea{height:200px;resize:vertical;line-height:1.68}
+.r{display:flex;gap:8px;flex-wrap:wrap;align-items:center;width:100%;min-width:0}
+.btn,.it button,#cx,#ex,.sec-btn{
+  min-height:42px;border:1px solid color-mix(in srgb,var(--accent) 55%,var(--line));
+  background:var(--card);color:var(--ink);border-radius:11px;padding:8px 14px;
+  cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-size:14px;font-weight:600;max-width:100%;white-space:normal;text-align:center;line-height:1.3;
+  transition:background .15s,border-color .15s
+}
+.btn:hover,.sec-btn:hover,.it button:hover,#cx:hover,#ex:hover{
+  background:color-mix(in srgb,var(--accent) 10%,var(--card));border-color:var(--accent)
+}
+.danger{border-color:#C62828!important;color:#C62828!important}
+.danger:hover{background:rgba(198,40,40,.08)!important}
+.hint{font-size:13.5px;color:var(--mut);line-height:1.6;margin:0;overflow-wrap:anywhere}
+.status-box{
+  padding:11px 13px;border-radius:11px;background:var(--bg);
+  border:1px solid var(--line);border-left:3.5px solid var(--gold);
+  font-size:13.5px;line-height:1.6;overflow-wrap:anywhere
+}
+.it{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:10px 0;min-width:0}
+.it-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.it-t{font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.it-meta{font-size:12px;color:var(--mut)}
+.it-acts{display:flex;gap:6px;flex:none}
+.it-acts button{min-height:36px;padding:0 12px;font-size:13px}
+#lst{max-height:360px;overflow-y:auto;padding-right:4px;-webkit-overflow-scrolling:touch}
+.pub-box{
+  background:var(--bg);border:1.5px solid var(--gold);
+  border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0
+}
+.pub-box strong{font-size:15px;font-weight:700;color:var(--ink)}
+.pub-box .pri{width:100%}
+
+/* History Body */
+.hb{width:100%;max-width:780px;margin:0 auto;padding:18px 14px;display:flex;flex-direction:column;gap:10px}
+.hs2{min-height:46px;border:1.5px solid color-mix(in srgb,var(--accent) 55%,var(--line));border-radius:24px;padding:0 18px;font-size:16px;background:var(--field);color:var(--ink);width:100%;outline:none}
+.hs2:focus{border-color:var(--accent)}
+.hc{font-size:13.5px;color:var(--mut);padding:2px 6px}
+#hr{display:flex;flex-direction:column;gap:8px}
+.hrow{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:6px 8px;min-width:0;box-shadow:var(--sh)}
+.hrow::before{content:"";width:7.5px;height:7.5px;border-radius:50%;background:var(--gold);margin-left:6px;flex:none}
+.hrow .t{flex:1;min-width:0;text-align:left;border:0;background:transparent;color:var(--ink);font-size:15px;font-weight:500;padding:8px 6px;cursor:pointer;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.hrow small{font-size:12.5px;color:var(--mut);font-weight:400}
+.hrow .x{min-height:38px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;padding:0 12px;font-size:13.5px;cursor:pointer;flex:none}
+
+/* Toast Notification */
+#toast{
+  position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);
+  background:var(--chead);color:#FAF6F0;border:1px solid rgba(226,177,91,.45);
+  padding:11px 20px;border-radius:999px;font-size:14px;font-weight:500;
+  box-shadow:0 10px 26px rgba(0,0,0,.32);opacity:0;pointer-events:none;
+  transition:opacity .2s,transform .2s;z-index:60;max-width:92vw;text-align:center
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ================= TABLET BREAKPOINT (<= 960px) ================= */
+@media (max-width:960px){
+  aside{width:254px}
+  .anav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ab{grid-template-columns:minmax(0,1fr);gap:16px;padding:16px;max-width:740px}
+  #lst{max-height:none;padding-right:0}
+}
+
+/* ================= MOBILE BREAKPOINT (<= 760px) ================= */
+@media (max-width:760px){
+  aside{
+    position:fixed;z-index:25;left:0;top:0;bottom:0;width:min(290px,84vw);
+    padding:calc(16px + env(safe-area-inset-top,0px)) 10px 16px;
+    transform:translateX(-100%);transition:transform .22s ease
+  }
+  #app.open aside{transform:none}
+  #app.open #bd{display:block;position:fixed;inset:0;background:rgba(22,6,10,.48);z-index:24}
+  #top{min-height:58px;padding:6px 10px}
+  #top .t{font-size:17px}
+  .m{max-width:92%;padding:12px 15px}
+  #msgs{padding:16px 12px 10px}
+  #bar{padding:8px 12px 12px}
+  #q{min-height:48px;padding:0 16px}
+  #send{width:48px;height:48px}
+  .fu button{min-height:38px;padding:6px 13px;font-size:13.5px}
+
+  /* Admin Panel Mobile Refinement */
+  .ah{padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;font-size:16px;gap:8px}
+  .ah button{min-height:36px;padding:6px 12px;font-size:13px;border-radius:9px}
+  .anav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 12px}
+  .anav button{min-height:40px;font-size:13.5px;padding:7px 8px}
+  .ab{padding:12px;gap:14px}
+  .card{padding:15px 14px;border-radius:14px;gap:10px}
+  .card h2{font-size:16.5px}
+  .card h3{font-size:14.5px}
+  .card input,.card textarea{font-size:16px}
+  .card textarea{height:175px}
+  .card .r{flex-direction:column;align-items:stretch;gap:8px}
+  .card .r .pri,.card .r .btn,.card .r .sec-btn,.card .r input{width:100%;min-width:0!important;flex:none;min-height:44px}
+  .pub-box{padding:12px}
+  .it{flex-direction:column;align-items:stretch;gap:8px;padding:11px 0}
+  .it-t{white-space:normal;overflow:visible;text-overflow:unset;line-height:1.45}
+  .it-acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+  .it-acts button{width:100%;min-height:38px}
+  .hrow{padding:6px}
+}
+
+/* ================= COMPACT MOBILE (<= 380px) ================= */
+@media (max-width:380px){
+  .anav{padding:8px 10px;gap:6px}
+  .anav button{font-size:12.5px;padding:6px 6px;min-height:38px}
+  .ab{padding:10px;gap:12px}
+  .card{padding:13px 12px}
+  #top .t{font-size:16px}
+}
+</style>
+</head>
+<body>
+<div id="app">
+<aside>
+  <div class="brand">
+    <div class="med">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 5.5C4.5 4.5 8 4.5 12 6.5c4-2 7.5-2 10-1V19c-2.5-1-6-1-10 1-4-2-7.5-2-10-1z"/>
+        <path d="M12 6.5V20"/>
+      </svg>
+    </div>
+    <div class="bt">সীরাতে খলীফাতুল উমাম</div>
+    <div class="bs">প্রশ্ন করুন, সীরাত মুবারক থেকে উত্তর জানুন</div>
+  </div>
+  <button class="sb" id="nc" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    নতুন জিজ্ঞাসা
+  </button>
+  <input id="hs" class="hs" placeholder="জিজ্ঞাসা খুঁজুন…" aria-label="জিজ্ঞাসা খুঁজুন">
+  <div class="lbl">জিজ্ঞাসার ইতিহাস</div>
+  <div id="hl"></div>
+  <div class="lbl">অপশন</div>
+  <button class="sb" id="th" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+    গাঢ় / হালকা থিম
+  </button>
+  <div class="sb fs">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h12v2M9 5v14M6 19h6M15 12h6M18 12v7"/></svg>
+    <span class="fl">লেখার আকার</span>
+    <span class="fb">
+      <button id="fm" type="button" aria-label="লেখা ছোট করুন">ক−</button>
+      <button id="fp" type="button" aria-label="লেখা বড় করুন">ক+</button>
+    </span>
+  </div>
+  <button class="sb" id="ex2" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+    এই জিজ্ঞাসা সংরক্ষণ করুন
+  </button>
+  <button class="sb" id="cl" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+    <span>সব জিজ্ঞাসা মুছুন</span>
+  </button>
+  <button class="sb" id="instApp" type="button" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01M9 9l3 3 3-3M12 6v6"/></svg>
+    অ্যাপ হিসেবে ইনস্টল করুন
+  </button>
+  <div class="sep"></div>
+  <button class="sb" id="adm" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+    অ্যাডমিন প্যানেল
+  </button>
+</aside>
+<div id="bd"></div>
+
+<main>
+  <header id="top">
+    <button class="ic" id="mn" type="button" aria-label="সাইডবার খুলুন বা বন্ধ করুন">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="ht">
+      <div class="t">সীরাতে খলীফাতুল উমাম</div>
+      <div class="onl"><i></i><span>সক্রিয়</span><span id="cn"></span></div>
+    </div>
+  </header>
+  <div id="msgs"><div id="wrap"></div></div>
+  <div id="bar">
+    <div id="row">
+      <label for="q" style="position:absolute;left:-9999px">প্রশ্ন লিখুন</label>
+      <input id="q" placeholder="আপনার প্রশ্ন লিখুন…" autocomplete="off">
+      <button id="send" type="button" aria-label="পাঠান">
+        <svg id="sendIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>
+      </button>
+    </div>
+    <div class="note">উত্তর শুধু সংরক্ষিত সীরাত মুবারকের তথ্যের ভিত্তিতে দেওয়া হয়</div>
+  </div>
+</main>
+</div>
+
+<!-- অ্যাডমিন পাসওয়ার্ড গেট -->
+<div id="gate" hidden>
+  <div class="gb" role="dialog" aria-modal="true" aria-label="অ্যাডমিন লগইন">
+    <label for="pw">অ্যাডমিন পাসওয়ার্ড</label>
+    <input id="pw" type="password" placeholder="পাসওয়ার্ড দিন (ডিফল্ট: 999)">
+    <div id="ge" style="color:#C62828;font-size:13.5px;min-height:18px"></div>
+    <div class="r">
+      <button id="go" type="button" class="pri">প্রবেশ করুন</button>
+      <button id="cx" type="button">বাতিল</button>
+    </div>
+  </div>
+</div>
+
+<!-- পূর্ণ ইতিহাস -->
+<section id="hall" hidden>
+  <div class="ah">
+    <b>জিজ্ঞাসার ইতিহাস</b>
+    <button id="hback" type="button">← ফিরে যান</button>
+  </div>
+  <div class="pbody">
+    <div class="hb">
+      <input id="ha" class="hs2" placeholder="জিজ্ঞাসা খুঁজুন…" aria-label="জিজ্ঞাসা খুঁজুন" autocomplete="off">
+      <div id="hc" class="hc"></div>
+      <div id="hr"></div>
+    </div>
+  </div>
+</section>
+
+<!-- অ্যাডমিন প্যানেল -->
+<section id="panel" hidden>
+  <div class="ah">
+    <b>অ্যাডমিন প্যানেল</b>
+    <button id="back" type="button">লগআউট</button>
+  </div>
+  <nav class="anav" id="anav" aria-label="অ্যাডমিন সেকশন">
+    <button type="button" class="act" data-target="card-add">নতুন লেখা</button>
+    <button type="button" data-target="card-list">সংরক্ষিত লেখা</button>
+    <button type="button" data-target="card-ai">AI ও পাসওয়ার্ড</button>
+    <button type="button" data-target="card-db">ডাটাবেজ ও প্রকাশ</button>
+  </nav>
+  <div class="pbody" id="pbody">
+    <div class="ab">
+      <!-- কার্ড ১: নতুন লেখা যোগ / সম্পাদনা -->
+      <div class="card" id="card-add">
+        <h2 id="formTitle">নতুন লেখা যোগ করুন</h2>
+        <label for="at">শিরোনাম (যেমন: উনার নতুন কোনো কারামত বা ঘটনা)</label>
+        <input id="at" placeholder="শিরোনাম লিখুন…">
+        <label for="ax">সীরাত মুবারকের লেখা</label>
+        <textarea id="ax" placeholder="এখানে তথ্য বা বিবরণ লিখুন, অথবা নিচের বাটন থেকে ওয়ার্ড ফাইল আপলোড করুন…"></textarea>
+        <div class="r">
+          <button id="sv" type="button" class="pri">সংরক্ষণ করুন</button>
+          <button id="cancelEdit" type="button" class="sec-btn" hidden>সম্পাদনা বাতিল</button>
+          <label class="btn" for="fl">ওয়ার্ড (.docx / .txt) আপলোড</label>
+          <input id="fl" type="file" accept=".docx,.txt" hidden>
+        </div>
+        <p class="hint">টিপস: নতুন কোনো লেখা সেভ করলে তা সাথে সাথে Supabase-এ জমা হবে এবং AI সব আর্টিকেল মিলিয়ে উত্তর দেবে।</p>
+      </div>
+
+      <!-- কার্ড ২: সংরক্ষিত লেখার তালিকা -->
+      <div class="card" id="card-list">
+        <h2>সংরক্ষিত সীরাত মুবারক <span id="artCount" style="font-size:14px;color:var(--accent)"></span></h2>
+        <input id="af" placeholder="সংরক্ষিত লেখা খুঁজুন…" autocomplete="off">
+        <div id="lst"></div>
+        <div class="r" style="margin-top:4px">
+          <button id="ex" type="button" class="sec-btn">JSON ব্যাকআপ ডাউনলোড</button>
+          <label class="btn" for="im">JSON ব্যাকআপ আপলোড</label>
+          <input id="im" type="file" accept=".json" hidden>
+        </div>
+      </div>
+
+      <!-- কার্ড ৩: AI ইঞ্জিন ও পাসওয়ার্ড -->
+      <div class="card" id="card-ai">
+        <h2>AI ইঞ্জিন ও পাসওয়ার্ড সেটিংস</h2>
+        <div id="aiStatus" class="status-box"></div>
+        <p class="hint">সব আর্টিকেল মিলিয়ে <b>নিজের সহজ ভাষায়</b> এবং <b>ধীরে ধীরে লাইন-বাই-লাইন</b> উত্তর পেতে ফ্রি <b>Google Gemini AI</b> যুক্ত করুন:</p>
+
+        <label for="wk">পাবলিক AI প্রক্সি URL (Cloudflare Worker — সবার ওয়েবসাইটের জন্য নিরাপদ)</label>
+        <input id="wk" placeholder="https://seerat-ai.yourname.workers.dev" autocomplete="off">
+
+        <label for="ak">ব্যক্তিগত Gemini API কী (শুধু এই ব্রাউজারে তাৎক্ষণিক পরীক্ষার জন্য — পাবলিক ফাইলে যাবে না)</label>
+        <input id="ak" type="password" placeholder="AIzaSy... (Google AI Studio থেকে ফ্রি)" autocomplete="off">
+
+        <div class="r">
+          <button id="saveAi" type="button" class="pri">সংরক্ষণ ও পরীক্ষা করুন</button>
+          <button id="clearAi" type="button" class="sec-btn">অফলাইন মোডে ফিরুন</button>
+        </div>
+
+        <h3>অ্যাডমিন পাসওয়ার্ড পরিবর্তন</h3>
+        <div class="r">
+          <input id="npw" type="password" placeholder="নতুন পাসওয়ার্ড লিখুন" style="flex:1;min-width:0">
+          <button id="chPw" type="button" class="sec-btn">পাসওয়ার্ড বদলান</button>
+        </div>
+        <p class="hint">Worker URL বা পাসওয়ার্ড বদলানোর পর পাবলিক সাইটে আপডেট করতে নিচের "আপডেটেড ওয়েবসাইট (index.html) ডাউনলোড করুন" বাটনে চাপুন।</p>
+      </div>
+
+      <!-- কার্ড ৪: পাবলিক ওয়েবসাইটে প্রকাশ ও Supabase -->
+      <div class="card" id="card-db">
+        <h2>পাবলিক ওয়েবসাইট ও ডাটাবেজ (Supabase)</h2>
+        <div class="pub-box">
+          <strong>পাবলিক ওয়েবসাইটের ফাইল ডাউনলোড</strong>
+          <p class="hint">সেটিংস (Worker URL, Supabase বা পাসওয়ার্ড) পরিবর্তন করার পর এই বাটনে চাপলে নতুন <b>index.html</b> ডাউনলোড হবে—এটি Netlify-তে আপলোড করে দিন।</p>
+          <button id="pubHtml" type="button" class="pri">আপডেটেড ওয়েবসাইট (index.html) ডাউনলোড করুন</button>
+        </div>
+
+        <h3>লাইভ ডাটাবেজ (Supabase)</h3>
+        <label for="du">Supabase প্রজেক্ট URL</label>
+        <input id="du" placeholder="https://xxxx.supabase.co" autocomplete="off">
+        <label for="dk">Supabase পাবলিক (anon / publishable) কী</label>
+        <input id="dk" type="password" placeholder="sb_publishable_... অথবা eyJ..." autocomplete="off">
+        <div class="r">
+          <button id="dt" type="button" class="pri">সংযোগ সংরক্ষণ ও পরীক্ষা</button>
+          <button id="copySql" type="button" class="sec-btn">SQL কোড কপি</button>
+          <button id="seedDb" type="button" class="sec-btn">সব লেখা ডাটাবেজে পাঠান</button>
+        </div>
+        <div id="ds" class="status-box"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="toast"></div>
+
+<script type="application/json" id="cfg">{"dbUrl": "https://bbkykwuvpahldfhqrdcw.supabase.co", "dbKey": "sb_publishable_cAAvzs6BV3iX-t7AE8dW5g_GPHd4gwR", "workerUrl": "https://seerat-ai.123masood123.workers.dev", "pwHash": "83cf8b609de60036a8277bd0e96135751bbc07eb234256d4b65b893360651bf2"}</script>
+<script type="application/json" id="kb">[{"id": "1445-1", "t": "তিনি কে?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি কে?\n\nসারা বিশ্বে মশহূর ঢাকা রাজারবাগ দরবার  শরীফের মহান মুরশিদ ক্বিবলা সাইয়্যিদুনা হযরত সুলত্বানুন নাছীর আলাইহিস সালাম উনার এবং ঢাকা রাজারবাগ দরবার শরীফের মহান আম্মাজী সাইয়্যিদাতুনা হযরত উম্মুল উমাম আলাইহাস সালাম উনার ছাহেবযাদা একমাত্র ছেলে সন্তান হলেন সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি।\n\nতিনি পিতৃ-মাতৃ উভয়কুলে আখেরী রসূল ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার আওলাদ বা বংশধর।\n\nতিনি মুফাসসিরে কুরআন, তিনি হাকিমে হাদীছ, তিনি সর্বোচ্চ মাক্বামের ফক্বীহ, তিনি জাহিরী-বাতিনী সর্বপ্রকার ইলমে অভিজ্ঞ।", "src": "1445"}, {"id": "1445-2", "t": "তিনি কেমন?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি কেমন?\n\nতিনি সবদিক হতে মানানসই।\n\nউনাকে দেখলে শামায়েলে তিরমিযীতে বর্ণিত আখেরী রসূল ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার হুলিয়া বা অবয়ব মুবারক চিত্রিত হয়।\n\nস্বাভাবিক উচ্চতায় উনার শরীর মুবারক মহান আল্লাহ পাক উনার বিশেষ সৃষ্টি।\n\nউনার জিসিম মুবারক অতীব নূরানী অত্যাধিক উজ্জ্বল গন্দম রঙ্গের। উনার চুল মুবারক কোকড়ানো নয় আবার পুরো সোজাও নয়।\n\nকুচকুচে কালো উনার চাপ দাড়ি মুবারক, উনার হাসোজ্জল চেহারা মুবারক, টোলপড়া উনার গাল মুবারক, উনার গাড়ো কালো চক্ষু মুবারক, উনার দীর্ঘ নাসিকা মুবারক, উনার কর্ণ মুবারক সবই সাক্ষাতে ধন্য প্রত্যেককে বিমোহিত করে।\n\nঅতীব কোমল উনার হাত মুবারক ও পা মুবারক কদমবুছীকারীকে আবেগে আপ্লুত করে।\n\nউনার গাম্ভীর্যতা ইমামুছ ছানী হযরত হাসান আলাইহিস সালাম উনার স্মরণ করিয়ে দেয়।\n\nউনার দৃঢ়চিত্ততায় ইমামুছ ছালিছ হযরত হুসাইন আলাইহিস সালাম উনার জালালিয়ত ফুটে উঠে।\n\nমূলত, সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি কেমন তা এক কথায় বলতে হলে তিনি আখেরী রসূল ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার পরিপূর্ণ নকশা মুবারক। উনার মেছাল তিনি নিজেই।", "src": "1445"}, {"id": "1445-3", "t": "কোথায় কিভাবে কাটে উনার শিশুকাল?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার শিশুকাল কোথায় কাটে?\n\nবাংলাদেশের রাজধানী ঢাকার প্রাণকেন্দ্র ছাহাবী রঙ্গের মারকাজ রাজারবাগ শরীফে বিলাদত শরীফ গ্রহণ করে রাজারবাগ শরীফেই উনার অবস্থান।\n\nতবে বিষয়টি অন্যান্যদের মত নয়।\n\nমুজাদ্দিদ পিতাজান আর উম্মুল উমাম আম্মাজান উনাদের একান্ত পৃষ্ঠপোষকতায় তিনি লালিত পালিত। বিলাদত শরীফ গ্রহণ হতে অদ্যবধি সুন্নতে নববীতে চলছে উনার প্রতিটি ক্ষণ।\n\nহারাম, নাজায়েজ, বিদয়াত, বেশরা এমনকি দৃষ্টিকটু কাজ হতেও তিনি সংরক্ষিত।\n\nতা'যীন, তাহনীক, আক্বীক্বাহ হতে শুরু করে সবই সুন্নতী নিয়ম মাফিক সম্পাদিত হয়।\n\nরাজারবাগ শরীফ সুন্নতী জামে মসজিদ ঘেসে উনার হুজরা শরীফ। হাটা-চলা শুরু করার পর হতে জুমুয়া ও ঈদে প্রায়ই মহান পিতাজান উনার সাথে মসজিদে গমন করতেন।\n\nসাধারণ শিশুরা যখন খেল তামাশায় মশগুল হতে চায়, তখন তিনি কুরআন শরীফের সবক নেন। অযথা সময় ক্ষেপন না করে করতেন জিহাদের অনুশীলন। তিলাওয়াত মশক, দৌড় প্রতিযোগিতা, নিশানা ঠিককরণ, দ্রুত হস্ত লিখন এগুলো উনার দৈনিক কাজ। আর সুন্নতী তারতীবে খাদিমদের পাগড়ী বেঁধে দেয়া ও দ্রুত পাগড়ী বাঁধার প্রতিযোগিতা উনার অত্যাধিক পছন্দ।\n\nপবিত্র ৯ই রমাদ্বান শরীফ রাত ৯টায় লাইলাতুল ইছনাইনিল আযীম শরীফ উনার বিলাদত শরীফ। সাইয়্যিদী নসবে আগমনকারী এ মহান মেহমান সাইয়্যিদী শানে সর্বদা প্রস্ফুটিত হতেন।\n\nশৈশবকালেই মুহম্মদিয়া জামিয়া শরীফ মাদরাসায় যাতায়াত করে এ মাদরাসাকে ধন্য করেন। মুবারক পদচারণায় উত্তরোত্তর বৃদ্ধি হয় এ মাদরাসার মান।\n\nকবুতর আর খোরগোশ পালন ছিল উনার প্রশান্তির কারণ। উনার জন্য সংরক্ষিত এলাকায় খাদিমদের নিয়ে দল বেঁধে সাইকেল চালিয়ে পরিবেশ করতেন মুখরিত।\n\nশিশু বয়সেই মহান পিতাজান আর উম্মুল উমাম আম্মাজান উনাদের সাথে দ্বীনি সফরে তিনি যে দেশের অধিকাংশ জেলায় গমন করেছেন, তা বলাই বাহুল্য। যা দীর্ঘ আলোচনার অবকাশ রাখে।\n\nতবে হ্যাঁ, পরিচ্ছন্ন ও গুছানো ভাব আর লাজুকতা উনার আভিজাত্যকে বারবার প্রকাশ করতো।\n\nএ কথা দিবালোকের চেয়েও সুস্পষ্ট যে, কেউ কখনোই উনার শিশু সুলভ আচরণ দেখেনি।", "src": "1445"}, {"id": "1445-4", "t": "কিভাবে অতিবাহিত হয় উনার কৈশোর?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার কৈশোর কিভাবে অতিবাহিত হয়?\n\nউনার কৈশোর কেটেছে ইলম, তা'লীম, রিয়াদ্বত-মাশাক্কাত আর দ্বীনি সফরে।\n\nবর্তমান সময়ে আমাদের সমাজে খেল-তামাশা করে, উড়নচণ্ডী হয়ে বেপরোয়া ভাবে কিশোরদের সময় কাটে। জীবনের এ গুরুত্বপূর্ণ সময়টির যথাযথ ব্যবহার তারা করেনা। কিন্তু এ সময়ে যে কত কাজ করা যায়, তার বাস্তব প্রমাণ হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি।\n\nবাজামায়াত তাকবীরে উলার সাথে নামাজ আদায় করার ব্যাপারে তিনি ছিলেন অত্যাধিক সচেতন। এক্ষেত্রে বৃষ্টি বাদল, ঝড় তুফান, বিদ্যুৎ বিভ্রাট কোন কিছুতেই তিনি হাল ছেড়ে দেননি।\n\nইলমে তাছাউফের নির্ধারিত সবক্ব ও যিকির-ফিকির যথাসময়ে যথাযথভাবে যথেষ্ট পরিমাণে সম্পন্ন করা দৈনিক উনার অপরিহার্য কাজ। এতে কোন ব্যস্ততা ও অজুহাত বাঁধা হতে পারেনি। এমনকি শারীরিক অসুস্থতাও নয়।\n\nরুটিন করে বিষয় ভিত্তিক দরস তাদরীস ও ইলম অনুশীলনে তিনি ব্যস্ত থাকতেন। এ ক্ষেত্রে কখনো কিতাব, কখনো খাতা আবার কখনো লাইব্রেরীতে সময় অতিবাহিত করতেন। মহান পিতাজান উনার বিশাল লাইব্রেরীর কত কিতাব যে উনার রপ্ত, তার হিসাব অজানা। আবার কিতাবের গুরুত্বের বিবেচনায় তিনি নিজস্ব আলাদা লাইব্রেরীও গড়ে তুলেন। জাহেরী ইলমের কোন কিছুই উনার অজানা নয়।\n\nউনার হায়াতে ত্বইয়্যিবায় দ্বীনি সফর গুরুত্বপূর্ণ বিষয়। ঈসায়ী হিসাবে দুই হাজার সালে তিনি প্রথম সফরে বের হন। উনার সফরনামা লিখতে শুরু করলে মোটা মোট কিতাব রচিত হবে।\n\nদ্বীনি সফরে প্রথম গমন করেন চট্টগ্রামে। উনার কদম মুবারক ধুলিতে ধন্য সেখানের বন্দর, নৌ খাটি, নোঙরকৃত জাহাজ, সমুদ্র সৈকত, চিড়িয়াখানা, লেক, পাহাড়। সেখানে ক্ষণে ক্ষণে উনার মুবারক কারামত দেখে অভিভূত অনেকেই।\n\nকক্সবাজার, খাগড়াছড়ি, রাঙ্গামাটি, বান্দরবান, কুমিল্লা, ফেনী, নূরপুর, আমানবাড়িয়া, চাঁদপুর এ সব জেলায় দ্বীনি সফরে তিনি অনেকবার গমন করেছেন।\n\nতৎকালীন রাজশাহী বিভাগের বগুড়া, জয়পুরহাট, নওগাঁ, নাটোর, চাঁপাইনবাবগঞ্জ, পাবনা, রাজশাহী, সিরাজগঞ্জ, দিনাজপুর, গাইবান্ধা, কুড়িগ্রাম, লালমনিরহাট, নীলফামারী, পঞ্চগড়, রংপুর ও ঠাকুরগাও এ জেলাগুলোতে টানা কয়েক বছর মহান পিতাজান ও আম্মাজান উনাদের সাথে তিনি দ্বীনি সফরে গমন করেছেন।\n\nউনার দ্বীনি সফরের তালিকায় ঢাকা বিভাগের কিশোরগঞ্জ, মাদারীপুর, মানিকগঞ্জ, মুন্সিগঞ্জ, নূরানীবাদ জেলা, খুলনা বিভাগের যশোর, ঝিনাইদহ, খুলনা, কুষ্টিয়া, মেহেরপুর, চুয়াডাঙ্গা জেলাও আছে। এ ছাড়াও সিলেট বিভাগের সিলেট, হবিগঞ্জ, মৌলভীবাজার, সুনামগঞ্জ জেলা আর বরিশাল বিভাগের ঝালকাঠি ও বরিশাল জেলাতেও তিনি সফর করেছেন।\n\nএখানে একটা বিষয় উল্লেখ যে, উনার দ্বীনি সফরের উদ্বোধনী হয়েছে উনার শিশুকালেই। কিন্তু শিশু কিশোর কোন বয়সের কোন ছাপ উনার মাঝে প্রতিফলিত হয়নি।\n\nতাহাজ্জুদ নামাজের ব্যাপারে উনার যে একাগ্রতা তা বলার অপেক্ষা রাখেনা। মুকীম অবস্থায় তো অবশ্যই এমনকি সফরের সময়েও এ বিষয় তিনি ছিলেন সচেতন।\n\nশৈশবকাল থেকে সফরকালীন সময়ে তিনি খাছ সুন্নতী তারতীবে লাঠি ব্যবহার করে খুতবা মুবারক দিয়ে নিজে ইমামতি করে খাদিমদেরকে নিয়ে জুমুয়ার নামাজ আদায় করতেন।\n\nতখন দুনিয়াবি হায়াত মুবারক উনার যদিও কম কিন্তু প্রতিটি কথা বলতেন ও কাজ করতেন বয়োজ্যেষ্ঠ বিজ্ঞ ও অভিজ্ঞ আলিমদের ন্যায়।", "src": "1445"}, {"id": "1445-5", "t": "কোথায় উনার বিচরণ?", "x": "সাইয়্যিদুনা হযরত খলীফাতুল উমাম আলাইহিস সালাম উনার বিচরণ কোথায়?\n\nউনার জাহেরী বিচরণ যদিও রাজারবাগ শরীফে কিন্তু বাতেনী বিচরণ যে কোথায়, তা চিন্তার উর্ধ্বে। তবে বাতেনীভাবে তিনি যে মহান আল্লাহ পাক ও হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনাদের সাথেই মিশে আছেন, তা বলার অপেক্ষাই রাখেনা।\n\nশিশুকাল ও কৈশোরকালে সাদা কাপড়ের কোর্তা ও সেলোয়ার ব্যবহার করার পাশাপাশি শরীয়ত সম্মত দৃষ্টি নন্দন বিভিন্ন রঙিন কাপড়ের কোর্তা ও সেলোয়ার তিনি পরিধান করতেন। এরপর একটা সময় আসলো তিনি রঙ্গিন পোশাক পরিধান করেননা। সাদাতেই তিনি সুশোভিত।\n\nতিনি রঙ্গিন কোর্তা পরিধান করেননা, বাবরী চুল মুবারক রেখেছেন, তাহলে এখনো কি তিনি শুধু সাদা পাগড়ীই পরিধান করবেন!\n\nনাকি মহান পিতাজান উনার সাথে মিল রেখে কালো-সবুজ পাগড়ীও পরিধান করবেন, এমনি বহু কল্পনার অবসান ঘটিয়ে ১৪৩৯ হিজরীর পবিত্র ৯ই রমাদ্বান শরীফ তিনি কালো রঙের পাগড়ী পরিধান করেন।\n\nএকটা সময়ে যদিও দ্বীনি সফরে বছরের অনেক দিন অতিবাহিত করতেন কিন্তু প্রেক্ষাপটের ভিন্নতায় দরবার শরীফেই অবস্থান করতে থাকেন। সংযুক্ত হয় নতুন ব্যস্ততা।\n\nকিতাবাদী পাঠ, ইলমী অনুশীলন আর দারস-তাদরীসের সাথে সাথে গবেষণা ও তাজদীদী কাজেও তিনি ব্যাপক ভূমিকা রাখেন।\n\nসংশোধন বা শুদ্ধকরণে উনার অভিযানে যেমন আছে দ্বীনি বিষয় তেমনি আছে দুনিয়াবী বিষয়। আছে যুগ যুগ ধরে চলে আসা অমিমাংসিত বিষয়গুলোর ফায়সালা।\n\nঈসায়ী ২০০৮ সালে 'গণিত পরিক্রমা' নামক প্রকাশনায় 'সমকোণ না লম্বকোণ' শিরোনামের প্রবন্ধে তিনি গণিতবিদদের মস্তিষ্কের জট খুলে দেন। জ্যামিতির বিষয়ে উনার এত সূক্ষ্ম ব্যাখ্যা পড়ে শুধু আশ্চর্যই নয় বরং নতুন সূত্র পায় গণিতে অত্যাধিক অভিজ্ঞ ও প্রসিদ্ধ গণিতবিদরা।\n\nতিনি থাকেন দরবার শরীফে কিন্তু আন্তর্জাতিক অনেক বিষয় এমনভাবে আলোচনা করেন, যেন তিনি প্রত্যেকটি বিষয়ের প্রত্যক্ষদর্শী।\n\nঢাকা বিশ্ববিদ্যালয়ের জীববিজ্ঞানের প্রফেসর মুবারক খিদমতে মাত্র ৫ মিনিট অবস্থান করে জীববিজ্ঞান বিষয়ে উনার তাত্ত্বিক পর্যালোচনা শুনে বলেন, আমি উনার ছাত্র হওয়ারও যোগ্য নই। তিনি আমার চোখ কান খুলে দিলেন।\n\nনিউইয়র্কে হাসপাতালের আইসিইউ এর বেডে লাইফ সাপোর্টে থাকা রাশেদ ছাহেব উনাকে স্মরণ করেন। পরক্ষণেই উনাকে চিকিৎসকের পোশাকে দেখতে পান। স্বপ্ন নয়, বাস্তবেই তিনি রাশেদ ছাহেবের অপারেশন সম্পন্ন করেন, অল্প সময়েই রাশেদ ছাহেবকে সুস্থ করে দেন।\n\nমূলত, উনার বিচরণ যে কোথায় কোথায়, তা এ লেখকের বোধগম্য নয়।", "src": "1445"}, {"id": "1445-6", "t": "উম্মাহর কল্যাণে উনার অবদান কতটুকু?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার অবদান এই উম্মাহর জন্য কতটুকু?\n\nউম্মাহর কল্যানে উনার অবদান গাণিতিক হারে নয়, জ্যামিতিক হারেও নয়, কোনভাবেই তা হিসেবে আনা সম্ভব নয়। তা অতলনীয় মহাসমুদ্র।\n\nশত শত বছর যাবত মুসাফিরের যাওয়ার দুরত্ব ৪৮ মাইল ধরে হিসাব করা হতো, তিনি এ ক্ষেত্রে বিশুদ্ধ হিসাব বের করেন। তিনি বলেন, ৪৮ মাইল নয় বরং ৫৪ মাইল হবে। এতে মুসলিম উম্মাহর নামাজের বিষয়টি সংরক্ষিত হয়। মনে রাখতে হবে, নামাজ কিন্তু দ্বীন ইসলাম উনার ভিত্তি।\n\nছদক্বাতুল ফিতর আদায় না করলে রোযা আসমান ও যমীনের মাঝে ঝুলে থাকে। মানুষ ফিতরা নির্ধারণ করে ১৬৫০ গ্রাম আটার দামে। এখানেও হিসাবের গলদ তিনি ঠিক করেন। ১৬৫০ গ্রাম নয় বরং ১৬৫৭ গ্রাম আটার দামে তিনি ফিতরার বিশুদ্ধ হিসাব প্রকাশ করেন। এতে দ্বীন ইসলাম উনার আরেকটা ভিত্তি রোযা কবুলেরও নিশ্চয়তা আসে।\n\nকাফিরদের গ্রেগরিয়ান ক্যালেন্ডার ব্যবহার করে মুসলমানরা নিজেদের ঈমানকে নড়বড়ে করছিল। আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম তিনি দুনিয়া হতে পর্দা মুবারক করার মাসের সাথে নিসবত করে হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি তাক্বউইমুশ শামসী বা মুসলমানদের জন্য সৌর পঞ্জিকা প্রণয়ন ও প্রচলন করেন। এতে মুসলমানদের ঈমান, আমল, আক্বীদা, স্বকীয়তা, তাহযীব-তামাদ্দুন সুরক্ষিত হয়। মুসলিম উম্মাহর জন্য এটা যে কত মহান উনার অবদান তা বলার অপেক্ষাই রাখেন।\n\n'বিজ্ঞানে মুসলমানদের অবদান' এ কথাকে 'বিজ্ঞানই মুসলমানদের অবদান' বাক্যে রুপান্তর করেন। এ রুপান্তরে মুসলমানদের আত্মিক অবস্থা যে কতটুকু রুপান্তরিত হয়েছে, তা হিসেবের উর্ধ্বে\n\nউনার অবদান লিপিবদ্ধ করা এ যেন মহাসমুদ্র হতে বিন্দু বিন্দু পরিমাণ পানি তুলে আনার প্রচেষ্টা। তারপরও চালাতে হবে এ ক্ষুদ্র প্রয়াস।", "src": "1445"}, {"id": "1445-7", "t": "উনার হাক্বীক্বত কি?", "x": "সাইয়্যিদুনা হযরত খলীফাতুল উমাম আলাইহিস সালাম উনার হাক্বীক্বত কত?\n\nউনার হাক্বীক্বত বুঝা কি কারো পক্ষে সম্ভব? সূর্য পশ্চিমে উদিত হতে পারে কিন্তু উনার হাক্বীক্বত অনুধাবন করা অসম্ভব।\n\nপ্রাথমিক অবস্থায় উনাকে 'ভাইয়া হুযূর' হিসেবে সম্বোধন করা হতো। একটা সময় আসলো 'শাহজাদা হুযূর' নামে তিনি পরিচিত হন। সময়ের আবর্তনে সারা বিশ্বব্যাপী 'খলীফাতুল উমাম' লক্বব মুবারকে তিনি প্রসিদ্ধ ও পরিচিত হন।\n\nহযরত সুলত্বানুন নাছীর আলাইহিস সালাম তিনি নূরে মুজাসসাম হাবীবুল্লাহ হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার সাথে হযরত আহলু বাইত শরীফ আলাইহিমুস সালাম উনাদের বিশেষ দীদার মুবারকের ঘোষণা যতবার দিয়েছেন, প্রত্যেকবারই হযরত খলীফাতুল উমাম আলাইহিস সালাম তিনিও ছিলেন।\n\nচার মাজহাবের চার ইমামকে ফায়িজ দিয়ে সতেজ ও সচল করার যে বিশেষ ঘটনা, সেখানেও তিনি আছেন।\n\nহুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনাকে উনার কিশোর বয়সী ছুরত মুবারকে দেখার রাশেদ ছাহেবের যে স্বপ্ন, সেখানেও তিনি আছেন।\n\nআলমগীর ছাহেবের দেখা স্বপ্নে ইমামুছ ছালিছ হযরত হুসাইন আলাইহিস সালাম হতে তিনিই জাহির হন।\n\nউনারই বিলাদত শরীফ উপলক্ষে আয়োজিত মাহফিলে আসার জন্য স্বয়ং হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম তিনি ইমদাদুল হক্ব ছাহেবকে স্বপ্নে নির্দেশ মুবারক দেন।\n\nউনারই বিলাদত শরীফ উপলক্ষে আয়োজিত মাহফিলে হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনাকে ছাহাবায়ে কিরাম রদ্বিয়াল্লাহু তায়ালা আনহুম ও আম্বিয়া কিরাম আলাইহিমুস সালাম উনাদেরসহ জাহির ও তদারকি করতে দেখেছেন উম্মু জাহিদুল্লাহ।\n\nএখন হযরত খলীফাতুল উমাম আলাইহিস সালাম উনার হাক্বীক্বত চিন্তা করার দায়িত্ব আপনি পাঠকের। চিন্তা করুন, চিন্তিত হন, চিন্তার বহিঃপ্রকাশ ঘটান।", "src": "1445"}, {"id": "1445-8", "t": "কিভাবে কাটে উনার প্রতিটি দিন?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার প্রতিটি দিন কিভাবে কাটে?\n\nমহান আল্লাহ পাক উনার এবং আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার দায়েমী নিসবত বা সম্পর্কযুক্ত হয়ে, কুরবত বা নৈকট্যপ্রাপ্ত হয়ে সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার প্রতিটি ক্ষণ যে অতিবাহিত হয়, তা কি আলাদা করে লেখার প্রয়োজন আছে?\n\nহ্যাঁ, আছে। বাতিনী বিষয় তো সাধারণ মানুষের দৃষ্টির আড়ালে। জাহিরী অনেক বিষয় আছে যেগুলো অনেকেরই অজানা।\n\n১৪৪২ হিজরীতে হাবীবুল্লাহ হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার মানহানী করার অপরাধে ফ্রান্স বিরোধী হয়ে পুরো বাংলাদেশ ফুসে উঠে। এই ফুসে উঠার নেপথ্যে ছাত্র আনজুমানে আল বাইয়্যিনাত মূল ভূমিকা রাখে। কিন্তু তখন ছাত্র আনজুমানের কার্যক্রমগুলো যে উনারই মুবারক পৃষ্ঠপোষকতায় সম্পন্ন হয়, তা সবারই অজানা।\n\nবাংলা ভাষা যে মুসলমানদেরই অবদান, এ বিষয়টি উম্মাহর মাঝে তিনিই সর্বপ্রথম দিবালোকের চেয়েও সুস্পষ্ট করেন।\n\nনাস্তিকদের আস্ফালন রোধে রাজারবাগ শরীফ হতে পরিচালিত আইন বিষয়ক বহুমুখী কার্যক্রমে তিনিই রাহবার।\n\nমাজলিসু রুইয়াতিল হিলাল কর্তৃক চাঁদ দেখা ও মাস শুরুর ঘোষণার ক্ষেত্রে উনার মুবারক নির্দেশনা সর্বাধিক গুরুত্বপূর্ণ বিষয়।\n\nযুব আনজুমানে আল বাইয়্যিনাতের মূল চালিকা শক্তি উনারই নছীহত মুবারক।\n\nসর্বোপরি ঢাকা শহর হতে শুরু করে দেশের ঘরে ঘরে, থানায় থানায়, আর জেলা, বিভাগ পর্যন্ত এমনকি আন্তর্জাতিক মহলেও ব্যাপকভাবে সাইয়্যিদু সাইয়্যিদিল আ'দাদ শরীফ পবিত্র ১২ই শরীফ পালনের যে তারতীব পরিকল্পনা মাফিক কার্যক্রম, তা যে সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনারই মুবারক স্বপ্ন, উনারই মুবারক ইরাদা এবং উনারই মুবারক নির্দেশনার প্রতিফলন তা বলার অপেক্ষাই রাখেনা।\n\nউনার খানকা শরীফে তিনি তা'লীম তালক্বীনে হিসাববিহীন সময় দেন। বাদ ফজর, বাদ যুহর, বাদ আছর, বাদ মাগরিব, বাদ ইশা, কোন ওয়াক্তই বাদ থাকেনা। এমনকি কখনো কখনো সুবহে সাদিকের আগ পর্যন্ত চলে উনার তা'লীমি ব্যস্ততা। তিনি কখনোই কাউকে নিরাশ করেননা।\n\nএভাবে বিরতিহীন লিখতে থাকলেও উনার ব্যস্ততার ক্ষেত্র লেখা শেষ হবেনা।\n\nতবে, হ্যাঁ। যত রকম ব্যস্ততাই হোকনা কেন, বাজামায়াত নামাজ আদায়, তাহাজ্জুদ নামাজ, সবক্ব আদায় করেন গুরুত্বের সাথে। একটা মূহুর্তের জন্যও তিনি মুহব্বত, মারিফাত এবং সুন্নত হতে তিনি জুদা হননা।", "src": "1445"}, {"id": "1445-9", "t": "উনার শুকরিয়া আদায়ে আমি বাধ্য কেন?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার শুকরিয়া আদায়ে আমি বাধ্য কেন?\n\nমহান আল্লাহ পাক এবং হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনাদের নির্দেশ মুবারক অনুযায়ী সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার শুকরিয়া আদায়ে আমি-আপনি-আমরা অবশ্যই বাধ্য।\n\nপিতৃকুল ও মাতৃকুল উভয় দিক হতে তিনি আল হাসানী-আল হুসাইনী, তিনি সাইয়্যিদ, তিনি আওলাদে রসূল, অর্থাৎ আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার বংশধর। আওলাদে রসূল উনাদেরকে মুহব্বত করতে এবং উনাদের বিদ্বেষ হতে পরহেজ থাকতে হাদীছ শরীফে আদেশ করা হয়েছে।\n\nবিশেষ বিশেষ ঘটনার মাধ্যমে অনেকবার সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনাকে আহলে বাইতে রসূল বা আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার পরিবারের অন্তর্ভুক্ত হিসেবে ঘোষণা করা হয়েছে। পবিত্র কুরআন শরীফে ও হাদীছ শরীফে আহলে বাইতে রসূল উনাদের মুহব্বত ও খিদমতের আনজাম মাখলুকাতের জন্য আবশ্যক করা হয়েছে।\n\nতিনি আমার মহান শায়েখ আলাইহিস সালাম উনার জাত পাকের অংশ। শায়েখী পরিবার উনাদের মুহব্বত ও গোলামীর আনজাম দেয়া আমি সালিকের জন্য অত্যাবশকীয়। তিনি আমার জন্য মহান উছীলা। তিনি বিহীন শায়েখী রেযার প্রত্যাশা দুঃস্বপ্ন স্বরূপ।\n\nতিনি এই উম্মাহর বেমেছাল রাহবার। উম্মাহর হিদায়েত, নাজাত ও অধিকার নিশ্চিতে তিনি যে ছায়াবৃক্ষ রোপন করেছেন, সে ছায়ার শীতল বাতাস পাচ্ছে প্রত্যেক মুসলমান। তাই, শুধু আমি নই প্রত্যেক মুসলমানই উনার শুকরিয়া আদায়ে বাধ্য।", "src": "1445"}, {"id": "1446-1", "t": "আমি কতটুকু জানি?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনাকে আমি কতটুকু জানি!\n\nমহান আল্লাহ পাক তিনি তো ইরশাদ মুবারক করেছেন, আমার ওলীগণ আমার কুদরতী জুব্বায় আবৃত হয়ে অবস্থান করেন, উনাদেরকে আমার ওলীগণ ব্যতিত অন্যরা চিনেনা।\n\nসত্যিই মহান আল্লাহ পাক উনার শ্রেষ্ঠতম মাহবূব ও মুহীব সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি খোদায়ী কুদরতী জুব্বায় এমনভাবে আছেন, আমরা উনাকে কেবল উপলব্ধি করি কিন্তু আক্ষরিক অর্থে উনাকে আমরা ধারণ করতে পারিনি। যা বলাই বাহুল্য।\n\nআমরা জেনেছি, বিশ্বজুড়ে হক্বের ধারক বাহক সিলসিলা রাজারবাগ শরীফের মহাসম্মানিত মুরশিদ ক্বিবলা সাইয়্যিদুনা হযরত সুলত্বানুন নাছীর আলাইহিস সালাম উনার লখতে জিগার একমাত্র ছাহেবজাদা হলেন সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম।\n\nযিনি খ্বলীফা হিসেবে এ ধরাধামে আগমন করেছেন।\n\nযিনি আহলে বাইতে রসূল হিসেবে স্বীকৃত হয়েই আবির্ভূত হয়েছেন।\n\nকিন্তু এতটুকুই নয়, উনাকে জানার আরো অনেক বিষয়ই উম্মাহর অজানা। যা দীর্ঘ আলোচনার দাবি রাখে।", "src": "1446"}, {"id": "1446-2", "t": "কেন এত শানদার মহিয়ান?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার আগমনী তারিখ পবিত্র ৯ই রমাদ্বান শরীফ কেন এত শানদার মহিয়ান\n\nসেকেন্ড আর মিনিট মিলে হয় ঘন্টা। ২৪ ঘন্টায় ১ দিন। ৩৫৪ বা ৩৫৫ দিনে হিজরী এক বছর। বছরের এত এত তারিখের ভীড়ে কিছু কিছু তারিখ বিশেষ বৈশিষ্ট্য মণ্ডিত। তবে বিশেষ দিবসসমূহের মাঝেও পবিত্র ৯ই রমাদ্বান শরীফ যে অনেক অনেক শানদার মহিয়ান তা বলাই বাহুল্য।\n\nজাহিরী বাতিনী প্রমাণাদি দ্বারা দিবালোকের চেয়েও সুস্পষ্ট যে, হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি আবনাউ রসূল উনাদের নকশা, তিনি যাহরায়ী বাগানের উজ্জ্বল নক্ষত্র। এ মহান শানে উনার সংযুক্তি সম্পর্কে অনেকেরই অজানা।\n\nইবনু রসূল হযরত আন নূরুল আউওয়াল আলাইহিস সালাম অর্থাৎ আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার প্রথম ছেলে সন্তান হযরত ক্বসিম আলাইহিস সালাম তিনি বিলাদত শরীফ গ্রহণ বা আগমন করেন এই পবিত্র রমাদ্বান শরীফ মাসের ২ তারিখ।\n\nআবার হযরত ইমামুছ ছানী আলাইহিস সালাম অর্থাৎ হযরত যাহরা আলাইহাস সালাম উনার প্রথম ছেলে হযরত হাসান আলাইহিস সালাম উনারও আগমন এই রমাদ্বান শরীফ মাসের ১৫ তারিখ।\n\nএকইভাবে সাইয়্যিদুনা হযরত সুলত্বানুন নাছীর আলাইহিস সালাম উনারও একমাত্র ছাহেবজাদা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি এই পবিত্র রমাদ্বান শরীফ মাসের ৯ তারিখ আগমন করে সেই মুবারক নিসবতেরই জানান দিয়েছেন। সুবহানাল্লাহ\n\nএ জন্যই তো স্বয়ং আখেরী রসূল হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম তিনি মুবারক স্বপ্নে অনেককেই পবিত্র ৯ই রমাদ্বান শরীফ উপলক্ষে ইন্তেজামে শরীক হওয়ার নির্দেশ মুবারক দিয়েছেন।\n\nএ শানদার আয়োজনে সংযুক্ত হয়ে আপনিও পেতে পারেন হাবীবী দীদার।", "src": "1446"}, {"id": "1446-3", "t": "নিসবতের দিকে তিনি কি স্বতন্ত্র?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি নিসবতের দিকে কি স্বতন্ত্র\n\nবিষয়টি যদিও স্পর্শকাতর, তবুও আলোচনার অতীব প্রয়োজন।\n\nসাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি খ্বলীফা হিসেবেই এই ধরাধামে আগমন করেন।\n\nতিনি ওলীয়ে মাদারজাদ।\n\nতিনি মাদারজাদভাবেই আহলে বাইতে রসূল।\n\nসঙ্গতকারণেই উনার মুহব্বত ঈমানের মূল, উনার ইতায়াত আমলের মূল, উনার রেযামন্দি নাযাতের মূল, যা মূলত হাদীছ শরীফেরই ঘোষণা।\n\nআহলে বাইতে রসূল হিসেবে তিনি স্বতন্ত্র অজুদ পাক।\n\nআবার খ্বলীফাতুল উমাম হিসেবে, খ্বলীফা হিসেবেও তিনি একক অস্তিত্ব মুবারক।\n\nএকইভাবে তিনি আওলাদে শায়েখ।\n\nশায়েখী জাত পাক হিসেবে তিনি যেমন অনন্য, তেমনি শায়েখজাদা হিসেবেও তিনি একক।\n\nএ দিক থেকেও তিনি স্বতন্ত্র অজুদ পাক।\n\nদ্বিমুখী নিসবতে তিনি সমান্তরাল।\n\nএখন কেউ যদি উনাকে কেবল শায়েখী জাত পাক হিসেবে জ্ঞান করে আহলে বাইতে রসূল ও খ্বলীফাতুল উমাম এ দুই নিসবত অস্বীকার করে তাহলে সে চরম ভুল করবে।\n\nআবার আহলে বাইতে রসূল হিসেবে মুহব্বত করেও কেউ যদি আহলে বাইতে শায়েখ হিসেবে মুহব্বত না করে, সেও চরম ভুল করবে।\n\nনিসবতের দিকে তিনি স্বতন্ত্র।\n\nনিসবতের দিকে তিনি সমান্তরাল।\n\nএখানে আক্বীদাহর সম্পর্ক।\n\nএখানে হুসনে যনের সম্পর্ক।\n\nবিষয়গুলো উপলব্ধি করা একান্ত আবশ্যক।\n\nকাজেই, সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার মুবারক শানে আক্বীদাহ ও হুসনে যন বিশুদ্ধ ও পরিশুদ্ধ করতে হবে।\n\nসেই আহ্বান আমাদের পরবর্তী কথাতেও।", "src": "1446"}, {"id": "1446-4", "t": "উনার ইস্তিকামত কেমন?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইস্তিকামত কেমন\n\nইস্তিকামত শব্দের বাংলা হলো দৃঢ় চিত্ততা। কিন্তু সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার মুবারক শানে ইস্তিকামত শব্দের প্রতিশব্দ খুঁজে পাওয়া এ অধমের জন্য অনেক কঠিন। তথাপি উম্মাহর অবগতির জন্য কলম চালাতে হয়।\n\nহাদীছে কুদসী শরীফের ঘোষণা অনুযায়ী সাধারণ ওলীআল্লাহ উনাদেরকে সাধারণ মানুষ কখনোই চিনতে পারেনা।\n\nতাহলে আহলে বাইতে রসূল উনাদের বিশেষ ব্যক্তিত্ব হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইস্তিকামত পরিমাপ করা চিনের চশমাধারী আর পাপিষ্ঠ হৃদয়ধারী আমাদের মত লোকদের জন্য কখনো কি সম্ভব? অসম্ভব বিষয়।\n\nতবে হ্যাঁ, গভীরভাবে ফিকির করলে আমরা উপলব্ধি করতে পারি।\n\nমহান আল্লাহ পাক এবং হাবীবুল্লাহ হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনাদের নিসবতে-ক্বুরবতে ও হাক্বীক্বতে তিনি যে কত বেমেছালভাবে ইস্তিকামত তা বলার অপেক্ষাই রাখেনা।\n\nএ ক্ষেত্রে উদাহরণ অনেক অনেক। বুঝার জন্য দু'একটিই যথেষ্ট।\n\nরাজারবাগ দরবার শরীফ হতে পরিচালিত আইনী কার্যক্রমসহ প্রশাসনিক বিষয়সমূহের তদারকি উনারই মুবারক তত্বাবধানে সম্পন্ন হয়ে থাকে। যা অনেকেরই জানা। তবে কাজে তিনি যে কত সময় দেন, কত পরিশ্রম করেন, তা অনেকরই অজানা।\n\n১৪৪৩ হিজরী সনের কথা। দরবার শরীফে দায়িত্বরত কয়েকজন হঠাৎ নিরুদ্দেশ। তাদের কোন খোঁজ পাওয়া যাচ্ছে না। তাদের পরিবার পরিজন, স্ত্রী, সন্তান, সহকর্মী সবাই অস্থির - হতাশ। তাদের কান্নাকাটি- আহাজারিতে সবাই নির্বিকার।\n\nসুলত্বানুন নাছীর সাইয়্যিদুনা হযরত মামদূহ মুরশিদ ক্বিবলা আলাইহিস সালাম তিনি ইরশাদ মুবারক করলেন, \"তাদেরকে আমি মহাসম্মানিত হাবীব হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার মুবারক জিম্মাদারিতে দিয়েছি। তাদেরকে কুদরতী ভাবে হিফাজত করা হবে।\n\nজন সাধারণের কাছে অপেক্ষা করা অনেক কঠিন। সময় যায় দিন যায় কিন্তু তাদের সন্ধান পাওয়া যায়না। এহেন কঠিন হতে কঠিনতর সময়ে সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি পবিত্র ক্বওল শরীফের উপর পুরোপুরি ইস্তিকামত ছিলেন।\n\nতিনি সকলকে সাহস দিলেন, মনোবল চাঙ্গা করলেন, এমন নসীহত শরীফ দিলেন যে সকলে ইত্বমিনান লাভ করলেন। তিনি ইরশাদ মুবারক করলেন, \"তোমরা চিন্তিত পেরেশান হয়োনা। তারা অবশ্যই ফিরে আসবে\"।\n\nসত্যিই গুম হওয়া ব্যক্তিরা সুস্থ সবলভাবেই ফিরে এলেন। সকলে ইতমিনান লাভ করলেন।\n\nসর্বোপরি সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইস্তিকামত দেখে সবাই উপদেশ গ্রহণ করলেন।\n\nউনার মুবারক ছোহবত গ্রহণকারী প্রত্যেকেই এ বিষয়ে অবগত ও স্বাক্ষী।\n\nকাজেই, সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইস্তিকামত দেখে নসীহত গ্রহণ করে সামনে অগ্রসর হতে হবে আমাদের সবাইকে।", "src": "1446"}, {"id": "1446-5", "t": "উনার আযীমত কেমন?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার আযীমত কেমন\n\nআযীমত বলতে শরীয়ত পালনে অবিচলতা, সুন্নত মুবারকে একনিষ্ঠতা, বিদআত-বেশরা ও হারামের ব্যাপারে কঠোরতা বুঝায়।\n\nমানুষ সাধারণত এমনকি কোন কোন আলিম উলামাও বিভিন্ন সময় বিভিন্ন অজুহাতে শরীয়তের কোন কোন বিষয়ে রুখসত বা শিথিলতা প্রদর্শন করে থাকে।\n\nকিন্তু সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার পবিত্র সাওয়ানেহ উমরী মুবারকে রুখসতের কোন সুযোগ নেই।\n\nজীবনের প্রতিটি মূহুর্তে তিনি পবিত্র সুন্নত মুবারক পালনে অত্যধিক সজাগ ও সচেতন।\n\nপোশাক-পরিচ্ছদ, আহার-নিদ্রাসহ সর্বক্ষেত্রে সুন্নত মুবারকই উনার একমাত্র অবলম্বন।\n\nউনি কোর্তা তৈরী করাবেন, দর্জিকে বারবার সুন্নতী মাপমত করার জন্য তাকীদ করেন, অনেক সময় দেন, সুন্নতী মাপের ইঞ্চি পরিমাণ এদিক সেদিক তিনি বরদাস্ত করেননা।\n\nযে কোন পণ্য সামগ্রী ক্রয়ের পূর্বে সে পণ্যের মাঝে বিধর্মীদের কোন ষড়যন্ত্র মিশ্রিত রয়েছে কিনা তা তিনি গভীরভাবে নিরিক্ষণ করেন। এমনকি কোন ঔষধ গ্রহণের পূর্বে তা পরীক্ষা তো করেনই এমনকি ক্ষেত্র বিশেষ সে বিষয়ে ডাক্তার ও ফার্মাসিস্টদেরকে নিয়ে বোর্ড গঠন করে সূক্ষ্মাতি সূক্ষ্মভাবে পরীক্ষা - নিরিক্ষা করে বেশরামুক্ত হওয়ার পর ব্যাপারে সুনিশ্চিত হয়েই তা গ্রহণ করেন।\n\nগান বাজনা হতে নিজেকে এতটুকু পরহেজ রাখেন যে, উনার হুজরা শরীফেও যেন বাহির থেকে কোন বাজনার শব্দ না আসে তা তদারকি করতে আলাদা দায়িত্বশীল রেখেছেন।\n\nছবির ব্যাপারে এত সচেতন যে, কোথাও যাওয়ার প্রয়োজনবোধ করলে আগে সে জায়গা ছবিমুক্ত কিনা তিনি তা নিশ্চিত হন। এরপরও বাড়তি সতর্কতার জন্য কখনো মাথার রুমাল বাড়িয়ে দিয়ে চেহারা ঢেকে রাখেন। আবার পরিস্থিতি অনুযায়ী কখনো ছাতার ছায়ায় নিজেকে পরিবেষ্টিত রাখেন। তিনি যেমন সদা সর্বদা ছবি-ভিডিও হতে পূর্ণ রুপে সংরক্ষিত থাকেন, একইভাবে অন্য কেউ কোন ভাবেই যেন ছবি করতে না পারে সে ব্যাপারে তিনি অতীব সতর্ক ও সজাগ থাকেন।\n\nসাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার পর্দা পালনের বিষয়টি সকলেরই জানা। তবে বুঝার জন্য এতটুকু উল্লেখই যথেষ্ট যে, গাইরে মাহরাম বালিকা ও মহিলা তো অনেক দূরের কথা, গাইরে মাহরাম নবজাতক কন্যা সন্তানও তিনি দেখেননা এবং উনার কাছে আনতে দেননা।\n\nকঠিন হতে কঠিনতর পরিস্থিতিতেও শরীয়তের উপর তিনি পূর্ণ ইস্তিকামত থাকেন। কোন কিছুই উনাকে শরীয়ত হতে নাড়াতে পারেনা।\n\nতাই, উনার আযীমত ফিকিরের জন্য আমাদের পরবর্তী কথাগুলো আপনার জানা প্রয়োজন।", "src": "1446"}, {"id": "1446-6", "t": "উনার ইলমের সূক্ষ্মতা কতটুকু সুস্পষ্ট?", "x": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইলমের সূক্ষ্মতা কতটুকু সুস্পষ্ট\n\nহাদীছ শরীফের ঘোষণা অনুযায়ী হযরত আহলু বাইত শরীফ আলাইহিমুস সালাম উনারা সর্ব প্রকার ইলম ও হিকমতের মালিক হয়েই দুনিয়াতে আগমন করেন।\n\nসাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম তিনি নূরে মুজাসসাম হাবীবুল্লাহ হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম উনার পক্ষ হতে সত্যায়িত হযরত আহলু বাইত শরীফ আলাইহিমুস সালাম উনাদের মধ্যে বিশেষ ব্যক্তিত্ব। সঙ্গতকারণে ইলম-হিকমতের মালিক হয়েই উনার আগমন।\n\nতথাপি উনার ইলমের সূক্ষ্মতার আলোচনা অত্যন্ত ব্যাপক। তবে উপলব্ধির জন্য গুটি কয়েক বিষয় আলোচনাই যথেষ্ট।\n\nসুলত্বানুন নাছীর সাইয়্যিদুনা মামদূহ হযরত মুরশিদ ক্বিবলা আলাইহিস সালাম উনার সাথে চুপিচুপি আলোচনা করে কোন বিষয়ে ফায়সালা আনার পর হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার কাছ থেকেও একই রকম ফায়সালা আসে। যদিও বাহ্যিকভাবে উনাদের একজনের নিকট অন্যজনের কথা বলা হয়নি, তারপরও উনাদের সিদ্ধান্ত একই রকম হয়ে যায়।\n\nএমনকি সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ফায়সালাকে হাবীবুল্লাহ হুযূর পাক ছল্লাল্লাহু আলাইহি ওয়া সাল্লাম তিনিও স্বপ্নযোগে সমর্থন করে সালিককে জানিয়ে দেন। এমন ঘটনা অনেক। কলেবর বৃদ্ধির আশংকায় তা বিস্তারিত আলোচিত হচ্ছে না।\n\nরাজারবাগ দরবার শরীফ সুন্নতী জামে মসজিদের ক্বিবলা নিয়ে কিছু কথা অনেকের অজানা। আগে বরাবর পশ্চিম দিকে ক্বিবলা করে নামাজ আদায় করা হতো, যা ছিল জিহাতী ক্বিবলা। পরবর্তীতে ১৪৩৮ হিজরীতে পবিত্র কাবা শরীফ বরাবর সূর্যের অবস্থানকে হিসাব করে ঠিক পশ্চিম হতে ডানে ৩০ ডিগ্রী ঘুরে ক্বিবলা নির্ধারণ করা হয়। যার মাধ্যমে সরাসরি কাবা শরীফ বরাবর ক্বিবলা নির্ধারিত হয়। ক্বিবলা নির্ধারণের সূক্ষ্মাতি সূক্ষ্ম এই হিসাবের সার্বিক বিষয়টি হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনারই মুবারক তত্বাবধানে সম্পন্ন হয়।\n\nমূলত, সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার ইলমের সূক্ষ্মতা এতই বিস্তৃত যে, অতি তীক্ষ্ণ দৃষ্টি সম্পন্নদের পক্ষেও অনুধাবন সম্ভব নয়। তারপরও হুসনে যনকে আরো সুদূর করতে আমরা আমাদের বুঝ অনুপাতে কিছু বিষয় পর্যায়ক্রমে আলোচনা করবো। ইনশাআল্লাহ", "src": "1446"}]</script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const wrap=$('wrap'),box=$('msgs'),q=$('q'),send=$('send'),sendIcon=$('sendIcon');
+const LS={
+  g(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},
+  s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+function downloadBlob(blob,name){
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download=name;a.style.display='none';
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),4000);
+}
+let toastTimer=0;
+function toast(msg){
+  const t=$('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3400);
+}
+
+// Pure-JS SHA-256 (works on both file:// and https://)
+function sha256(str){
+  const bytes=new TextEncoder().encode(str);
+  const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  const H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const l=bytes.length, bitLen=l*8;
+  const padLen=((l+9+63)&~63);
+  const b=new Uint8Array(padLen);b.set(bytes);b[l]=0x80;
+  const dv=new DataView(b.buffer);
+  dv.setUint32(padLen-8,Math.floor(bitLen/0x100000000));dv.setUint32(padLen-4,bitLen>>>0);
+  const W=new Uint32Array(64);
+  for(let o=0;o<padLen;o+=64){
+    for(let i=0;i<16;i++)W[i]=dv.getUint32(o+i*4);
+    for(let i=16;i<64;i++){
+      const s0=((W[i-15]>>>7)|(W[i-15]<<25))^((W[i-15]>>>18)|(W[i-15]<<14))^(W[i-15]>>>3);
+      const s1=((W[i-2]>>>17)|(W[i-2]<<15))^((W[i-2]>>>19)|(W[i-2]<<13))^(W[i-2]>>>10);
+      W[i]=(W[i-16]+s0+W[i-7]+s1)>>>0;
+    }
+    let [a,b1,c,d,e,f,g,h]=H;
+    for(let i=0;i<64;i++){
+      const S1=((e>>>6)|(e<<26))^((e>>>11)|(e<<21))^((e>>>25)|(e<<7));
+      const ch=(e&f)^((~e)&g);
+      const t1=(h+S1+ch+K[i]+W[i])>>>0;
+      const S0=((a>>>2)|(a<<30))^((a>>>13)|(a<<19))^((a>>>22)|(a<<10));
+      const maj=(a&b1)^(a&c)^(b1&c);
+      const t2=(S0+maj)>>>0;
+      h=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b1;b1=a;a=(t1+t2)>>>0;
+    }
+    H[0]=(H[0]+a)>>>0;H[1]=(H[1]+b1)>>>0;H[2]=(H[2]+c)>>>0;H[3]=(H[3]+d)>>>0;
+    H[4]=(H[4]+e)>>>0;H[5]=(H[5]+f)>>>0;H[6]=(H[6]+g)>>>0;H[7]=(H[7]+h)>>>0;
+  }
+  return H.map(x=>x.toString(16).padStart(8,'0')).join('');
+}
+
+const EMB_CFG=JSON.parse($('cfg').textContent||'{}');
+const EMB_KB=JSON.parse($('kb').textContent||'[]');
+const KB_SIG=sha256($('kb').textContent).slice(0,16);
+
+let CFG=Object.assign({dbUrl:'',dbKey:'',workerUrl:'',pwHash:sha256('999')},EMB_CFG,LS.g('sm_cfg_v2',{}));
+if(!CFG.dbUrl&&EMB_CFG.dbUrl)CFG.dbUrl=EMB_CFG.dbUrl;
+if(!CFG.dbKey&&EMB_CFG.dbKey)CFG.dbKey=EMB_CFG.dbKey;
+if(!CFG.workerUrl&&EMB_CFG.workerUrl)CFG.workerUrl=EMB_CFG.workerUrl;
+if(!CFG.pwHash&&EMB_CFG.pwHash)CFG.pwHash=EMB_CFG.pwHash;
+
+let articles=[];
+if(LS.g('sm_kb_sig','')===KB_SIG && Array.isArray(LS.g('sm_articles_v2',null))){
+  articles=LS.g('sm_articles_v2',EMB_KB.slice());
+}else{
+  articles=EMB_KB.map(a=>Object.assign({},a));
+  LS.s('sm_kb_sig',KB_SIG);
+  LS.s('sm_articles_v2',articles);
+}
+
+const INSTR=`তুমি সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার সীরাত মুবারক বিষয়ক একজন বিশ্বস্ত, বিনয়ী ও সুদক্ষ প্রশ্নোত্তর সহকারী।
+
+মূল নিয়মাবলি (অবশ্যই মেনে চলবে):
+১) তথ্যসূত্র ও সমন্বয়: নিচে দেওয়া সকল সংরক্ষিত সীরাত মুবারকের আর্টিকেল একসাথে বিশ্লেষণ করে শুধু সেই তথ্যের ভিত্তিতে উত্তর দেবে। একই বিষয়ে একাধিক আর্টিকেলে তথ্য থাকলে সেগুলো মিলিয়ে সুন্দর একটি সমন্বিত উত্তর তৈরি করবে। আর্টিকেলে নেই এমন কোনো তথ্য নিজে থেকে যোগ করবে না বা অনুমান করবে না।
+২) নিজের ভাষায় সহজ উপস্থাপনা: আর্টিকেলের লেখা হুবহু কপি-পেস্ট করে তুলে দেবে না। মূল তথ্য ও ভাব সম্পূর্ণ অবিকৃত রেখে সহজ, সাবলীল ও প্রাঞ্জল বাংলায় নিজের ভাষায় গুছিয়ে লিখবে। তবে সীরাত মুবারকে ব্যবহৃত আদব-সম্মানসূচক শব্দ ও সম্বোধন (যেমন: সাইয়্যিদুনা, হযরত, আলাইহিস সালাম, উনার, উনাকে, তিনি, মুবারক, শরীফ) অবশ্যই অক্ষুণ্ণ রাখবে।
+৩) প্রশ্ন অনুযায়ী সঠিক পরিধি (খুব জরুরি): ব্যবহারকারী ঠিক যতটুকু জানতে চেয়েছে শুধু ততটুকুই উত্তর দেবে—বেশিও নয়, কমও নয়।
+   - ছোট বা নির্দিষ্ট প্রশ্নে সরাসরি ২ থেকে ৪ বাক্যে সহজ ও গোছানো উত্তর দেবে। অপ্রাসঙ্গিক ইতিহাস বা বাড়তি অনুচ্ছেদ যোগ করবে না।
+   - কেবল ব্যবহারকারী যদি "বিস্তারিত", "পুরোটা", "সবকিছু", "বিশদভাবে" জানতে চায় বা বড় কোনো বিষয়ের পূর্ণ বিবরণ চায়, তখনই সুন্দরভাবে ছোট ছোট অনুচ্ছেদে ভাগ করে বিস্তারিত লিখবে।
+৪) ফরম্যাটিং: কোনো মার্কডাউন চিহ্ন (#, *, **, _, \` ইত্যাদি) ব্যবহার করবে না। পরিষ্কার স্বাভাবিক গদ্যে লিখবে এবং প্রয়োজনে অনুচ্ছেদ আলাদা করবে।
+৫) তথ্য না থাকলে: বিনয়ের সাথে বলবে যে এ বিষয়ে সংরক্ষিত সীরাত মুবারকে কোনো তথ্য পাওয়া যায়নি।
+৬) পরবর্তী সাজেশন: উত্তরের একদম শেষে একটি নতুন লাইনে ঠিক এই চিহ্নটি লিখবে: [[সাজেশন]] এবং তার নিচে ঠিক ৩টি প্রাসঙ্গিক পরবর্তী প্রশ্ন (প্রতিটি আলাদা লাইনে, কোনো নম্বর বা চিহ্ন ছাড়া)। প্রশ্নগুলো সংক্ষিপ্ত, আকর্ষণীয়, সংরক্ষিত তথ্যের ভিত্তিতে উত্তর দেওয়া যায় এমন এবং আগে করা হয়নি এমন হবে।
+৭) ভাষা: ব্যবহারকারী যে ভাষায় প্রশ্ন করবে, সেই ভাষাতেই উত্তর দেবে।`;
+
+const kbText=()=>articles.map((a,i)=>`[আর্টিকেল ${i+1}: ${a.t}]\n${a.x}`).join('\n\n---\n\n');
+
+// ================= SUPABASE LIVE DB =================
+const dbOn=()=>!!(CFG.dbUrl&&CFG.dbKey);
+function dbH(x){
+  const h={apikey:CFG.dbKey,'content-type':'application/json'};
+  if(/^eyJ/.test(CFG.dbKey))h.Authorization='Bearer '+CFG.dbKey;
+  return Object.assign(h,x||{});
+}
+const dbU=p=>CFG.dbUrl.replace(/\/+$/,'').replace(/\/rest\/v1$/,'')+'/rest/v1/articles'+(p||'');
+async function dbList(){
+  const r=await fetch(dbU('?select=id,title,body&order=id.asc'),{headers:dbH()});
+  if(!r.ok)throw new Error('DB '+r.status);
+  return(await r.json()).map(a=>({dbId:a.id,id:'db-'+a.id,t:a.title||'',x:a.body||'',src:'db'}));
+}
+async function dbAdd(t,x){
+  const r=await fetch(dbU(),{method:'POST',headers:dbH({Prefer:'return=representation'}),body:JSON.stringify({title:t,body:x})});
+  if(!r.ok)throw new Error('DB add failed');
+  const a=(await r.json())[0];
+  return{dbId:a.id,id:'db-'+a.id,t:a.title||t,x:a.body||x,src:'db'};
+}
+async function dbUpdate(dbId,t,x){
+  const r=await fetch(dbU('?id=eq.'+encodeURIComponent(dbId)),{method:'PATCH',headers:dbH({Prefer:'return=representation'}),body:JSON.stringify({title:t,body:x})});
+  if(!r.ok)throw new Error('DB update failed');
+  return{dbId,id:'db-'+dbId,t,x,src:'db'};
+}
+async function dbDel(dbId){
+  const r=await fetch(dbU('?id=eq.'+encodeURIComponent(dbId)),{method:'DELETE',headers:dbH()});
+  if(!r.ok)throw new Error('DB delete failed');
+}
+
+let dbMsg='';
+async function syncDb(){
+  if(!dbOn()){
+    dbMsg='ডাটাবেজ সংযুক্ত নয়। এখন বিল্ট-ইন মোডে চলছে ('+bn(articles.length)+'টি লেখা)।';
+  }else{
+    try{
+      const remote=await dbList();
+      if(remote.length){
+        const normT=s=>s.replace(/[?!❓❗\s]+/g,'').trim();
+        const remoteMap=new Map(remote.map(a=>[normT(a.t),a]));
+        const merged=[];
+        EMB_KB.forEach(base=>{
+          const key=normT(base.t);
+          if(remoteMap.has(key)){merged.push(remoteMap.get(key));remoteMap.delete(key);}
+          else merged.push(Object.assign({},base));
+        });
+        remoteMap.forEach(a=>merged.push(a));
+        articles=merged;
+        LS.s('sm_articles_v2',articles);
+        CK=null;
+        dbMsg='Supabase ডাটাবেজ সংযুক্ত আছে (ডাটাবেজে '+bn(remote.length)+'টি, মোট '+bn(articles.length)+'টি লেখা)।';
+      }else{
+        dbMsg='Supabase সংযুক্ত আছে (ডাটাবেজ এখন ফাঁকা, তাই মূল '+bn(articles.length)+'টি লেখা ব্যবহৃত হচ্ছে)।';
+      }
+    }catch(e){
+      dbMsg='ডাটাবেজের সাথে সংযোগ হয়নি। সর্বশেষ সংরক্ষিত '+bn(articles.length)+'টি লেখা ব্যবহৃত হচ্ছে।';
+    }
+  }
+  const d=$('ds');if(d)d.textContent=dbMsg;
+}
+
+// ================= PRECISION OFFLINE FALLBACK =================
+const STOP=new Set('কি কী কে কেন কেমন কোথায় কখন কত কিভাবে কীভাবে কোন কোনো সম্পর্কে বলুন বলো বল জানতে চাই আমি আমরা উনার উনি উনাকে তিনি তাঁর তার এর ও এবং আর হয় হয়েছিল ছিল ছিলেন করেন করে থেকে জন্য যে যা এই সেই একটি একটা কিছু কতটুকু সময়টা বিশেষ বিষয়ে ব্যাপারে আমাকে একটু দয়া করে দাও দিন তো না নয়'.split(' '));
+
+const ALIAS=[
+  [/পরিচয়|পরিচিতি|তিনি কে|নাম কী|কে তিনি/,'তিনি কে মুরশিদ ক্বিবলা সুলত্বানুন নাছীর উম্মুল উমাম ছাহেবযাদা আওলাদ বংশধর মুফাসসিরে কুরআন ফক্বীহ'],
+  [/পিতা|মাতা|বাবা|মা|বংশ|আওলাদ|সন্তান|ছাহেবজাদা|সাহেবজাদা/,'পিতৃ মাতৃ সুলত্বানুন নাছীর উম্মুল উমাম ছাহেবযাদা আওলাদ বংশধর আল হাসানী আল হুসাইনী সাইয়্যিদ'],
+  [/চেহারা|গঠন|দেখতে|রঙ|রং|চুল|দাড়ি|দাড়ি|চোখ|হাত|পা|নাক|হুলিয়া|অবয়ব|স্বভাব|চরিত্র|গুণ/,'তিনি কেমন হুলিয়া অবয়ব জিসিম মুবারক নূরানী গন্দম চুল দাড়ি চেহারা গাল চক্ষু নাসিকা হাত পা গাম্ভীর্যতা দৃঢ়চিত্ততা'],
+  [/শিশুকাল|শৈশব|ছোটবেলা|ছোট বেলা|মাদরাসা|মাদ্রাসা|কবুতর|খরগোশ|খোরগোশ|সাইকেল|আকীকা|আকিকা|তাহনীক|তাজীন/,'শিশুকাল রাজারবাগ শরীফ বিলাদত শরীফ সুন্নতী জামে মসজিদ কুরআন শরীফের সবক পাগড়ী মুহম্মদিয়া জামিয়া শরীফ কবুতর খোরগোশ সাইকেল'],
+  [/জন্ম|বিলাদত|আগমন|৯ই রমজান|৯ রমজান|রমাদ্বান|তারিখ|শানদার|মহিয়ান|ক্বসিম|কাসিম|হাসান/,'আগমনী তারিখ ৯ই রমাদ্বান শরীফ রাত ৯টা লাইলাতুল ইছনাইনিল আযীম শানদার মহিয়ান হযরত ক্বসিম হযরত হাসান ২ তারিখ ১৫ তারিখ হাবীবী দীদার'],
+  [/কৈশোর|কিশোর|পড়াশোনা|পড়াশোনা|শিক্ষা|লাইব্রেরী|লাইব্রেরি|তাহাজ্জুদ|তাকবীরে উলা|তাসাউফ|তাছাউফ|জুমুয়া|খুতবা/,'কৈশোর ইলম তা\'লীম রিয়াদ্বত বাজামায়াত তাকবীরে উলা তাছাউফ সবক্ব যিকির লাইব্রেরী তাহাজ্জুদ জুমুয়া খুতবা'],
+  [/সফর|ভ্রমণ|জেলা|বিভাগ|চট্টগ্রাম|কক্সবাজার|রাজশাহী|সিলেট|খুলনা|বরিশাল|২০০০/,'দ্বীনি সফর দুই হাজার চট্টগ্রাম কক্সবাজার খাগড়াছড়ি রাঙ্গামাটি বান্দরবান কুমিল্লা রাজশাহী বগুড়া রংপুর খুলনা সিলেট বরিশাল'],
+  [/বিচরণ|পাগড়ি|পাগড়ী|পাগড়ী|পোশাক|কালো|গণিত|জ্যামিতি|সমকোণ|লম্বকোণ|জীববিজ্ঞান|প্রফেসর|ঢাকা বিশ্ববিদ্যালয়|নিউইয়র্ক|আইসিইউ|রাশেদ|অপারেশন|চিকিৎসক/,'কোথায় উনার বিচরণ জাহেরী বাতেনী কালো পাগড়ী ১৪৩৯ ২০০৮ গণিত পরিক্রমা সমকোণ লম্বকোণ ঢাকা বিশ্ববিদ্যালয় জীববিজ্ঞান প্রফেসর নিউইয়র্ক আইসিইউ রাশেদ ছাহেব অপারেশন'],
+  [/অবদান|কল্যাণ|মুসাফির|৪৮ মাইল|৫৪ মাইল|ফিতরা|ফেতরা|সদকাতুল|ছদক্বাতুল|১৬৫০|১৬৫৭|আটা|ক্যালেন্ডার|পঞ্জিকা|সৌর|তাকউইম|তাক্বউইম|বিজ্ঞান/,'উম্মাহর কল্যাণে উনার অবদান মুসাফির ৪৮ মাইল ৫৪ মাইল ছদক্বাতুল ফিতর ১৬৫০ ১৬৫৭ গ্রাম আটা গ্রেগরিয়ান ক্যালেন্ডার তাক্বউইমুশ শামসী সৌর পঞ্জিকা বিজ্ঞানই মুসলমানদের অবদান'],
+  [/হাকীকত|হাকিকত|হাক্বীক্বত|লকব|লক্বব|ভাইয়া হুযূর|ভাইয়া হুজুর|শাহজাদা|চার ইমাম|মাজহাব|মাযহাব|স্বপ্ন|আলমগীর|ইমদাদুল|জাহিদুল্লাহ/,'উনার হাক্বীক্বত ভাইয়া হুযূর শাহজাদা হুযূর খলীফাতুল উমাম দীদার চার মাজহাব চার ইমাম ফায়িজ রাশেদ ছাহেব আলমগীর ছাহেব ইমদাদুল হক্ব উম্মু জাহিদুল্লাহ'],
+  [/রুটিন|প্রতিদিন|প্রতিটি দিন|ব্যস্ততা|ফ্রান্স|১৪৪২|ছাত্র আনজুমান|যুব আনজুমান|বাংলা ভাষা|নাস্তিক|আইন|চাঁদ দেখা|হেলাল|হিলাল|১২ই শরীফ|বারোই|খানকা/,'প্রতিটি দিন ১৪৪২ ফ্রান্স ছাত্র আনজুমান বাংলা ভাষা নাস্তিক আইন মাজলিসু রুইয়াতিল হিলাল চাঁদ দেখা যুব আনজুমান ১২ই শরীফ খানকা শরীফ তা\'লীম তালক্বীন'],
+  [/শুকরিয়া|শুকরিয়া|কৃতজ্ঞতা|বাধ্য|মুহব্বত|আহলে বাইত|উছীলা|উসিলা|রাহবার|ছায়াবৃক্ষ/,'উনার শুকরিয়া আদায়ে আমি বাধ্য কেন আল হাসানী আল হুসাইনী আওলাদে রসূল আহলে বাইতে রসূল শায়েখী পরিবার উছীলা রাহবার ছায়াবৃক্ষ'],
+  [/কতটুকু জানি|কুদরতী জুব্বা|জুব্বা|ওলী|অলি/,'আমি কতটুকু জানি কুদরতী জুব্বা ওলীগণ মাহবূব মুহীব লখতে জিগার'],
+  [/নিসবত|স্বতন্ত্র|সমান্তরাল|মাদারজাদ|আকীদা|আক্বীদাহ|হুসনে যন|অজুদ/,'নিসবতের দিকে তিনি কি স্বতন্ত্র ওলীয়ে মাদারজাদ আহলে বাইতে রসূল অজুদ পাক আওলাদে শায়েখ দ্বিমুখী নিসবত সমান্তরাল আক্বীদাহ হুসনে যন'],
+  [/ইস্তিকামত|দৃঢ়চিত্ততা|দৃঢ়|১৪৪৩|নিরুদ্দেশ|গুম|সাহস|মনোবল|অপেক্ষা/,'উনার ইস্তিকামত দৃঢ় চিত্ততা প্রশাসনিক ১৪৪৩ নিরুদ্দেশ গুম জিম্মাদারি কুদরতী হিফাজত সাহস ইত্বমিনান'],
+  [/আযীমত|আজিমত|রুখসত|শিথিলতা|দর্জি|কোর্তা|পণ্য|ঔষধ|ওষুধ|ডাক্তার|ফার্মাসিস্ট|গান|বাজনা|ছবি|ভিডিও|রুমাল|ছাতা|পর্দা|মাহরাম|নবজাতক/,'উনার আযীমত রুখসত সুন্নত কোর্তা দর্জি পণ্য ঔষধ ডাক্তার ফার্মাসিস্ট গান বাজনা ছবি ভিডিও রুমাল ছাতা পর্দা গাইরে মাহরাম নবজাতক'],
+  [/ইলমের সূক্ষ্মতা|সূক্ষ্মতা|ক্বিবলা|কিবলা|কেবলা|১৪৩৮|৩০ ডিগ্রী|ডিগ্রি|পশ্চিম|সূর্য|জিহাতী|ফায়সালা/,'উনার ইলমের সূক্ষ্মতা ফায়সালা সুন্নতী জামে মসজিদ ক্বিবলা জিহাতী ক্বিবলা ১৪৩৮ কাবা শরীফ সূর্যের অবস্থান পশ্চিম ডানে ৩০ ডিগ্রী']
+];
+
+const STARTER_QS=[
+  'উনার পরিচয় কী?',
+  'উনার চেহারা ও অবয়ব মুবারক কেমন?',
+  'উনার বিলাদত শরীফ কবে ও কোথায়?',
+  'উম্মাহর কল্যাণে উনার অবদান কী কী?',
+  'পবিত্র ৯ই রমাদ্বান শরীফ কেন এত শানদার?',
+  'উনার প্রতিটি দিন কীভাবে কাটে?',
+  'উনার আযীমত ও পর্দা পালন কেমন?',
+  'মসজিদের ক্বিবলা নির্ধারণে উনার সূক্ষ্ম ইলম কেমন?'
+];
+
+const nm=t=>t
+  .replace(/[\u200c\u200d]/g,'')
+  .replace(/\u09CD\u09AC/g,'')
+  .replace(/\u09BC/g,'')
+  .replace(/[ছশষ]/g,'স')
+  .replace(/[যজ]/g,'জ')
+  .replace(/ণ/g,'ন')
+  .replace(/ী/g,'ি')
+  .replace(/ূ/g,'ু')
+  .replace(/[ড়ঢ়]/g,'র')
+  .replace(/ঁ/g,'')
+  .toLowerCase();
+
+const wd=t=>t.replace(/[^\u0980-\u09FFa-zA-Z0-9\s]/g,' ').replace(/[\u200c\u200d]/g,'').split(/\s+/).filter(Boolean);
+const gr=ws=>{
+  const g=new Set();
+  ws.forEach(w=>{
+    const x=nm(w);if(!x)return;
+    g.add('W:'+x);
+    if(x.length<3){g.add(x);return}
+    for(let i=0;i<=x.length-3;i++)g.add(x.slice(i,i+3));
+  });
+  return g;
+};
+
+let CK=null,CK_SIG='';
+function buildIndex(){
+  const sig=articles.length+':'+articles.map(a=>a.t.length+a.x.length).join(',');
+  if(CK&&CK_SIG===sig)return CK;
+  CK_SIG=sig;
+  const items=[],df=new Map();
+  articles.forEach((art,secIdx)=>{
+    const ps=art.x.split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean);
+    const hg=gr(wd(art.t));
+    ps.forEach((p,pi)=>{
+      if(pi===0 && p.length<105 && (p.endsWith('?')||p.endsWith('!')) && ps.length>1){
+        gr(wd(p)).forEach(x=>hg.add(x));
+        return;
+      }
+      const g=gr(wd(p));
+      g.forEach(x=>df.set(x,(df.get(x)||0)+1));
+      items.push({idx:items.length,sec:secIdx,title:art.t,p,g,hg});
+    });
+  });
+  const N=items.length||1;
+  CK={items,idf:x=>Math.log(1+N/(df.get(x)||.5))};
+  return CK;
+}
+
+function rankQuery(query){
+  const C=buildIndex();
+  let extraKw='';
+  ALIAS.forEach(a=>{if(a[0].test(query))extraKw+=' '+a[1]});
+  const rawWs=wd(query).filter(w=>!STOP.has(w));
+  const ws=rawWs.concat(wd(extraKw));
+  if(!ws.length)return null;
+  const qg=gr(ws);
+  const directG=gr(rawWs.length?rawWs:ws);
+  let tot=0;qg.forEach(x=>tot+=C.idf(x));
+  if(!tot)return null;
+
+  const sc=C.items.map(it=>{
+    let bodyScore=0,headScore=0,directHit=0;
+    qg.forEach(x=>{
+      const w=C.idf(x);
+      if(it.g.has(x))bodyScore+=w;
+      if(it.hg.has(x))headScore+=w;
+    });
+    directG.forEach(x=>{
+      if(x.startsWith('W:')&&(it.g.has(x)||it.hg.has(x)))directHit+=1;
+    });
+    const directBonus=rawWs.length?(directHit/rawWs.length)*0.55:0;
+    const s=(bodyScore/tot)+0.55*(headScore/tot)+directBonus;
+    return{it,s,hc:headScore/tot,bc:bodyScore/tot,dh:directHit};
+  });
+  sc.sort((a,b)=>b.s-a.s);
+  return{C,sc,best:sc[0]};
+}
+
+function dynamicSuggestions(askedSet,usedSecs,nearSec){
+  const pool=[];
+  articles.forEach((a,idx)=>{
+    const cleanT=a.t.replace(/[?!❓❗]+$/,'').trim();
+    const qStr=cleanT.endsWith('?')?cleanT:cleanT+'?';
+    pool.push({q:qStr,sec:idx});
+  });
+  const out=[],pickedSec=new Set();
+  const cands=pool
+    .filter(c=>!askedSet.has(c.q)&&!usedSecs.has(c.sec))
+    .sort((a,b)=>Math.abs(a.sec-nearSec)-Math.abs(b.sec-nearSec));
+  cands.forEach(c=>{if(out.length<3&&!pickedSec.has(c.sec)){pickedSec.add(c.sec);out.push(c.q)}});
+  STARTER_QS.forEach(sq=>{if(out.length<3&&!askedSet.has(sq)&&!out.includes(sq))out.push(sq)});
+  return out;
+}
+
+async function smartOffline(t){
+  const asked=new Set(hist.filter(h=>h.u).map(h=>h.t));asked.add(t);
+  const wds=wd(t);
+  if(/(সালাম|আসসালামু|হ্যালো|হাই|hello|hi)/i.test(t)&&wds.length<=4){
+    return 'ওয়ালাইকুমুস সালাম। সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার সম্পর্কে যা জানতে চান, জিজ্ঞাসা করুন।\n[[সাজেশন]]\n'+dynamicSuggestions(asked,new Set(),0).join('\n');
+  }
+  const wantDetail=/বিস্তারিত|পুরো|সম্পূর্ণ|সবকিছু|সব কিছু|বিশদ|পুরাটা/.test(t);
+  let effectiveQ=t;
+  if(wantDetail && wds.length<=3){
+    const prevU=[...hist].reverse().find(h=>h.u);
+    if(prevU)effectiveQ=prevU.t+' বিস্তারিত';
+  }
+  const R=rankQuery(effectiveQ);
+  if(!R||!R.best||R.best.s<0.18){
+    return 'দুঃখিত, এ বিষয়ে সংরক্ষিত সীরাত মুবারকে সরাসরি তথ্য পাওয়া যায়নি। অন্যভাবে প্রশ্ন করে দেখুন, অথবা নিচের বিষয়গুলো থেকে বেছে নিন।\n[[সাজেশন]]\n'+dynamicSuggestions(asked,new Set(),0).join('\n');
+  }
+  const bestSec=R.best.it.sec;
+  const secItems=R.C.items.filter(x=>x.sec===bestSec);
+
+  let selected=[];
+  if(wantDetail){
+    selected=secItems;
+  }else if(R.best.bc>=0.25 && R.best.dh>=1){
+    let chars=0;
+    for(const item of R.sc){
+      if(selected.length>=2 || (selected.length>=1 && chars>380))break;
+      if(item.s>=R.best.s*0.72){selected.push(item.it);chars+=item.it.p.length;}
+    }
+    selected.sort((a,b)=>a.idx-b.idx);
+  }else{
+    let chars=0;
+    for(const it of secItems){
+      if(selected.length>=3 || (selected.length>=1 && chars>450))break;
+      selected.push(it);chars+=it.p.length;
+    }
+  }
+
+  const body=selected.map(x=>x.p).join('\n\n');
+  const moreHint=(!wantDetail && secItems.length>selected.length)?'\n\n(আরও বিস্তারিত জানতে চাইলে "বিস্তারিত বলুন" লিখুন।)':'';
+  const usedSecs=new Set(selected.map(x=>x.sec));
+  return body+moreHint+'\n[[সাজেশন]]\n'+dynamicSuggestions(asked,usedSecs,bestSec).join('\n');
+}
+
+// ================= STREAMING GEMINI ENGINE =================
+let activeController=null;
+
+function parseReply(raw){
+  let t=(raw||'').trim();
+  t=t.replace(/\*\*(.*?)\*\*/g,'$1').replace(/^#{1,4}\s+/gm,'');
+  let i=t.indexOf('[[');
+  if(i<0)return{a:t,s:[]};
+  const a=t.slice(0,i).trim();
+  const s=t.slice(i).replace(/^\[\[[^\]\n]*\]{0,2}/,'').split('\n').map(x=>x.replace(/^[\s\-*•\d.)]+/,'').trim()).filter(x=>x&&x.length<130).slice(0,3);
+  return{a,s};
+}
+
+function createTyper(bubbleEl){
+  let fullRaw='', shownLen=0, streamDone=false, stopped=false, rafId=0, lastTs=0;
+  let resolveDone;
+  const finished=new Promise(r=>{resolveDone=r});
+
+  const textNode=document.createTextNode('');
+  const caret=document.createElement('span');
+  caret.className='caret';
+
+  function initDom(){
+    if(!bubbleEl.contains(textNode)){
+      bubbleEl.className='m bot';
+      bubbleEl.textContent='';
+      bubbleEl.append(textNode,caret);
+    }
+  }
+
+  function visibleTarget(){
+    let clean=fullRaw.replace(/\*\*(.*?)\*\*/g,'$1').replace(/^#{1,4}\s+/gm,'');
+    const idx=clean.indexOf('[[');
+    if(idx>=0)return clean.slice(0,idx).trimEnd();
+    if(clean.endsWith('['))return clean.slice(0,-1);
+    return clean;
+  }
+
+  function autoScroll(){
+    const nearBottom=(box.scrollHeight - box.scrollTop - box.clientHeight) < 150;
+    if(nearBottom)box.scrollTop=box.scrollHeight;
+  }
+
+  function step(ts){
+    if(stopped){caret.remove();resolveDone(fullRaw);return}
+    const target=visibleTarget();
+    if(shownLen < target.length){
+      initDom();
+      const gap=target.length - shownLen;
+      const interval=gap>180?12:gap>60?18:24;
+      if(ts - lastTs >= interval){
+        lastTs=ts;
+        const chunk=gap>240?10:gap>100?5:gap>30?3:2;
+        shownLen=Math.min(target.length, shownLen + chunk);
+        textNode.textContent=target.slice(0,shownLen);
+        autoScroll();
+      }
+      rafId=requestAnimationFrame(step);
+    }else if(streamDone){
+      initDom();
+      textNode.textContent=target;
+      caret.remove();
+      autoScroll();
+      resolveDone(fullRaw);
+    }else{
+      rafId=requestAnimationFrame(step);
+    }
+  }
+
+  return{
+    push(chunk){
+      if(stopped||!chunk)return;
+      fullRaw+=chunk;
+      if(!rafId)rafId=requestAnimationFrame(step);
+    },
+    end(){
+      streamDone=true;
+      if(!rafId)rafId=requestAnimationFrame(step);
+      return finished;
+    },
+    stop(){
+      stopped=true;
+      if(rafId)cancelAnimationFrame(rafId);
+      caret.remove();
+      resolveDone(fullRaw);
+    },
+    getRaw(){return fullRaw}
+  };
+}
+
+async function consumeSSE(response, onChunk, signal){
+  const ct=(response.headers.get('content-type')||'').toLowerCase();
+  if(ct.includes('application/json')){
+    const j=await response.json();
+    const txt=j.text || (j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts.map(p=>p.text||'').join('')) || '';
+    if(!txt)throw new Error('Empty JSON reply');
+    onChunk(txt);
+    return;
+  }
+  const reader=response.body.getReader();
+  const decoder=new TextDecoder('utf-8');
+  let buf='', gotAny=false;
+  while(true){
+    if(signal&&signal.aborted)break;
+    const {value,done}=await reader.read();
+    if(done)break;
+    buf+=decoder.decode(value,{stream:true});
+    const lines=buf.split('\n');
+    buf=lines.pop()||'';
+    for(const rawLine of lines){
+      const line=rawLine.trim();
+      if(!line.startsWith('data:'))continue;
+      const dataStr=line.slice(5).trim();
+      if(!dataStr||dataStr==='[DONE]')continue;
+      try{
+        const j=JSON.parse(dataStr);
+        const piece=j.text || (j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts.map(p=>p.text||'').join('')) || '';
+        if(piece){gotAny=true;onChunk(piece)}
+      }catch(e){}
+    }
+  }
+  if(!gotAny && !(signal&&signal.aborted))throw new Error('Empty stream');
+}
+
+async function streamGemini(promptText, historyArr, onChunk, signal){
+  const sys=INSTR+'\n\n=== সংরক্ষিত সীরাত মুবারক ===\n'+kbText()+'\n=== সীরাত মুবারক শেষ ===';
+  const contents=historyArr.map(h=>({role:h.u?'user':'model',parts:[{text:h.t}]}));
+  contents.push({role:'user',parts:[{text:promptText}]});
+  const payload={
+    systemInstruction:{parts:[{text:sys}]},
+    contents,
+    generationConfig:{temperature:0.3,maxOutputTokens:2048}
+  };
+
+  const wk=(CFG.workerUrl||'').trim();
+  if(wk){
+    const url=wk.replace(/\/+$/,'')+'?stream=1';
+    const r=await fetch(url,{
+      method:'POST',
+      headers:{'content-type':'application/json'},
+      body:JSON.stringify(payload),
+      signal
+    });
+    if(!r.ok)throw new Error('Worker '+r.status);
+    await consumeSSE(r,onChunk,signal);
+    return true;
+  }
+
+  const key=(LS.g('sm_gemini_key','')||'').trim();
+  if(!key)return false;
+
+  const models=['gemini-3.8-flash','gemini-3.5-flash-lite'];
+  for(const m of models){
+    const url='https://generativelanguage.googleapis.com/v1beta/models/'+m+':streamGenerateContent?alt=sse&key='+encodeURIComponent(key);
+    const r=await fetch(url,{
+      method:'POST',
+      headers:{'content-type':'application/json'},
+      body:JSON.stringify(payload),
+      signal
+    });
+    if(r.ok){
+      await consumeSSE(r,onChunk,signal);
+      return true;
+    }
+  }
+  throw new Error('Gemini API error');
+}
+
+// ================= CHAT UI =================
+const SEND_SVG='<path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/>';
+const STOP_SVG='<rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor" stroke="none"/>';
+
+let hist=[],chats=LS.g('sm_chats',[]),cur=null,busy=false,activeTyper=null;
+
+function setBusy(state){
+  busy=state;
+  if(state){
+    send.classList.add('stop');
+    send.setAttribute('aria-label','থামান');
+    sendIcon.innerHTML=STOP_SVG;
+  }else{
+    send.classList.remove('stop');
+    send.setAttribute('aria-label','পাঠান');
+    sendIcon.innerHTML=SEND_SVG;
+    activeController=null;
+    activeTyper=null;
+  }
+}
+
+function addMsg(cls,text){
+  const d=document.createElement('div');
+  d.className='m '+cls;
+  if(text===null){
+    d.innerHTML='<span class="typing-dots"><i></i><i></i><i></i></span>';
+  }else{
+    d.textContent=text;
+  }
+  wrap.appendChild(d);
+  box.scrollTop=box.scrollHeight;
+  return d;
+}
+
+function showFollowUps(list){
+  if(!list||!list.length)return;
+  const d=document.createElement('div');d.className='fu';
+  list.forEach(txt=>{
+    const b=document.createElement('button');b.type='button';b.textContent=txt;
+    b.onclick=()=>ask(txt);
+    d.appendChild(b);
+  });
+  wrap.appendChild(d);
+  box.scrollTop=box.scrollHeight;
+}
+
+async function ask(t){
+  t=(t||'').trim();if(!t||busy)return;
+  setBusy(true);q.value='';
+  document.querySelectorAll('.fu').forEach(e=>e.remove());
+  addMsg('user',t);
+  const b=addMsg('bot wait',null);
+  const typer=createTyper(b);
+  activeTyper=typer;
+  activeController=new AbortController();
+
+  try{
+    let usedAi=false;
+    const hasAi=!!((CFG.workerUrl||'').trim() || (LS.g('sm_gemini_key','')||'').trim());
+    if(hasAi){
+      try{
+        usedAi=await streamGemini(t,hist.slice(-8),chunk=>typer.push(chunk),activeController.signal);
+      }catch(aiErr){
+        if(!activeController.signal.aborted)usedAi=false;
+      }
+    }
+    if(!usedAi && !activeController.signal.aborted && !typer.getRaw()){
+      const offText=await smartOffline(t);
+      typer.push(offText);
+    }
+    const raw=await typer.end();
+    const z=parseReply(raw);
+    const finalAns=z.a||'উত্তর থামানো হয়েছে।';
+    b.className='m bot';
+    b.textContent=finalAns;
+    hist.push({u:1,t},{u:0,t:finalAns});
+    if(!activeController.signal.aborted && z.s.length)showFollowUps(z.s);
+    saveChat();
+  }catch(e){
+    typer.stop();
+    b.className='m bot';
+    b.textContent='দুঃখিত, উত্তর প্রস্তুত করতে সাময়িক সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।';
+  }
+  setBusy(false);q.focus();
+}
+
+function welcome(){
+  wrap.textContent='';hist=[];cur=null;
+  addMsg('bot','আসসালামু আলাইকুম। সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার সম্পর্কে যা জানতে চান, জিজ্ঞাসা করুন।');
+  showFollowUps(STARTER_QS);
+}
+
+function renderH(){
+  $('cn').textContent=cur?' · '+cur.t:'';
+  const l=$('hl');l.textContent='';
+  const qv=($('hs').value||'').trim();
+  const ls=qv?chats.filter(c=>c.t.includes(qv)||c.m.some(h=>h.t.includes(qv))):chats;
+  if(!ls.length){
+    const d=document.createElement('div');d.className='hn';
+    d.textContent=chats.length?'কিছু পাওয়া যায়নি':'এখনো কিছু জিজ্ঞাসা করা হয়নি';
+    l.appendChild(d);return;
+  }
+  ls.slice(0,6).forEach(c=>{
+    const r=document.createElement('div');r.className='hit'+(c===cur?' cur':'');
+    const b=document.createElement('button');b.type='button';b.className='t';b.textContent=c.t;b.onclick=()=>loadChat(c);
+    const x=document.createElement('button');x.type='button';x.className='x';x.setAttribute('aria-label','মুছুন');x.textContent='×';
+    x.onclick=()=>{chats=chats.filter(z=>z!==c);LS.s('sm_chats',chats);if(cur===c)welcome();renderH()};
+    r.append(b,x);l.appendChild(r);
+  });
+  if(ls.length>6){
+    const m=document.createElement('button');m.type='button';m.className='sb';m.style.justifyContent='center';
+    m.textContent='সব দেখুন ('+bn(ls.length)+')';
+    m.onclick=()=>openHall(qv);
+    l.appendChild(m);
+  }
+}
+
+function loadChat(c){
+  if(busy)return;cur=c;hist=c.m.slice();wrap.textContent='';
+  hist.forEach(h=>addMsg(h.u?'user':'bot',h.t));
+  renderH();closeSb();
+}
+function saveChat(){
+  if(!hist.length)return;
+  if(!cur){cur={id:Date.now(),t:hist[0].t.slice(0,40),m:hist};chats.unshift(cur)}
+  else cur.m=hist;
+  chats=chats.slice(0,100);LS.s('sm_chats',chats);renderH();
+}
+
+// Sidebar, theme, font size
+const mq=matchMedia('(max-width:760px)');
+function closeSb(){if(mq.matches)$('app').classList.remove('open')}
+$('mn').onclick=()=>$('app').classList.toggle(mq.matches?'open':'fold');
+$('bd').onclick=closeSb;
+$('nc').onclick=()=>{if(busy)return;welcome();renderH();closeSb()};
+$('hs').oninput=renderH;
+
+const dr=document.documentElement;
+{const v=LS.g('sm_theme',null);if(v)dr.dataset.theme=v}
+$('th').onclick=()=>{
+  const dk=dr.dataset.theme==='dark';
+  const v=dk?'light':'dark';dr.dataset.theme=v;LS.s('sm_theme',v);
+};
+
+let fs=LS.g('sm_fs3',17.5);
+function setFs(v){fs=Math.max(14,Math.min(25,v));dr.style.setProperty('--fs',fs+'px');LS.s('sm_fs3',fs)}
+setFs(fs);
+$('fm').onclick=()=>setFs(fs-1.5);
+$('fp').onclick=()=>setFs(fs+1.5);
+
+$('ex2').onclick=()=>{
+  if(!hist.length){toast('সংরক্ষণ করার মতো কোনো কথোপকথন নেই');return}
+  downloadBlob(new Blob([hist.map(h=>(h.u?'প্রশ্ন: ':'উত্তর: ')+h.t).join('\n\n')],{type:'text/plain;charset=utf-8'}),'seerat-chat.txt');
+};
+let arm=0;
+$('cl').onclick=()=>{
+  const sp=$('cl').querySelector('span');
+  if(!arm){arm=setTimeout(()=>{arm=0;sp.textContent='সব জিজ্ঞাসা মুছুন'},3000);sp.textContent='নিশ্চিত? আবার চাপুন';return}
+  clearTimeout(arm);arm=0;sp.textContent='সব জিজ্ঞাসা মুছুন';
+  chats=[];LS.s('sm_chats',chats);welcome();renderH();toast('সব জিজ্ঞাসা মুছে ফেলা হয়েছে');
+};
+
+send.onclick=()=>{
+  if(busy){
+    if(activeController)activeController.abort();
+    if(activeTyper)activeTyper.stop();
+    return;
+  }
+  ask(q.value);
+};
+q.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&!busy)ask(q.value)});
+
+// History modal
+function openHall(q0){$('ha').value=q0||'';renderHall();$('hall').hidden=false;closeSb()}
+function renderHall(){
+  const qv=$('ha').value.trim();
+  const ls=qv?chats.filter(c=>c.t.includes(qv)||c.m.some(h=>h.t.includes(qv))):chats;
+  $('hc').textContent=chats.length?'মোট '+bn(chats.length)+'টি জিজ্ঞাসা'+(qv?' · পাওয়া গেছে '+bn(ls.length)+'টি':''):'এখনো কিছু জিজ্ঞাসা করা হয়নি';
+  const l=$('hr');l.textContent='';
+  ls.forEach(c=>{
+    const r=document.createElement('div');r.className='hrow';
+    const b=document.createElement('button');b.type='button';b.className='t';
+    const t=document.createElement('span');t.textContent=c.t;b.appendChild(t);
+    const d=c.id?new Date(c.id):null;
+    if(d&&!isNaN(d)){const sm=document.createElement('small');sm.textContent=d.toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'});b.appendChild(sm)}
+    b.onclick=()=>{loadChat(c);$('hall').hidden=true};
+    const x=document.createElement('button');x.type='button';x.className='x';x.textContent='মুছুন';
+    x.onclick=()=>{chats=chats.filter(z=>z!==c);LS.s('sm_chats',chats);if(cur===c)welcome();renderH();renderHall()};
+    r.append(b,x);l.appendChild(r);
+  });
+}
+$('ha').oninput=renderHall;
+$('hback').onclick=()=>{$('hall').hidden=true};
+
+// ================= ADMIN PANEL =================
+let editIdx=-1;
+const pbody=$('pbody');
+const navBtns=Array.from(document.querySelectorAll('#anav button[data-target]'));
+
+function setActiveTab(targetId){
+  navBtns.forEach(b=>b.classList.toggle('act',b.dataset.target===targetId));
+}
+
+function cardTopInBody(el){
+  return el.getBoundingClientRect().top - pbody.getBoundingClientRect().top + pbody.scrollTop;
+}
+
+function scrollToCard(targetId){
+  const el=$(targetId);
+  if(!el||!pbody)return;
+  setActiveTab(targetId);
+  const top=Math.max(0, cardTopInBody(el) - 12);
+  pbody.scrollTo({top,behavior:'smooth'});
+}
+
+if($('anav')){
+  $('anav').onclick=e=>{
+    const b=e.target.closest('button[data-target]');if(!b)return;
+    scrollToCard(b.dataset.target);
+  };
+}
+
+// Smooth scroll-spy for Admin tabs on mobile & tablet
+if(pbody){
+  let spyTick=false;
+  pbody.addEventListener('scroll',()=>{
+    if(spyTick)return;
+    spyTick=true;
+    requestAnimationFrame(()=>{
+      spyTick=false;
+      const pbTop=pbody.getBoundingClientRect().top;
+      let curId='card-add';
+      for(const b of navBtns){
+        const el=$(b.dataset.target);
+        if(el && (el.getBoundingClientRect().top - pbTop) <= 44)curId=b.dataset.target;
+      }
+      setActiveTab(curId);
+    });
+  },{passive:true});
+}
+
+function updateAiStatus(customMsg){
+  if(customMsg){$('aiStatus').textContent=customMsg;return}
+  const wk=(CFG.workerUrl||'').trim(), key=(LS.g('sm_gemini_key','')||'').trim();
+  let txt='';
+  if(wk)txt='বর্তমান মোড: পাবলিক Google Gemini AI (Cloudflare Worker সক্রিয়)। সব ভিজিটর নিজের ভাষায় লাইভ উত্তর পাবে।';
+  else if(key)txt='বর্তমান মোড: ব্যক্তিগত Google Gemini AI (শুধু এই ব্রাউজারে সক্রিয়)। সবার জন্য চালু করতে Cloudflare Worker URL বসান।';
+  else txt='বর্তমান মোড: অফলাইন স্মার্ট মোড। Gemini-এর মতো নিজের ভাষায় উত্তর পেতে নিচে ফ্রি Worker URL বা Gemini API কী দিন।';
+  $('aiStatus').textContent=txt;
+}
+
+function resetForm(){
+  editIdx=-1;
+  $('formTitle').textContent='নতুন লেখা যোগ করুন';
+  $('sv').textContent='সংরক্ষণ করুন';
+  $('cancelEdit').hidden=true;
+  $('at').value='';$('ax').value='';
+}
+
+function renderAdminList(){
+  const fv=($('af').value||'').trim().toLowerCase();
+  const l=$('lst');l.textContent='';
+  $('artCount').textContent='('+bn(articles.length)+'টি)';
+  const indexed=articles.map((a,i)=>({a,i})).filter(({a})=>!fv||a.t.toLowerCase().includes(fv)||a.x.toLowerCase().includes(fv));
+  if(!indexed.length){l.innerHTML='<p class="hint">কোনো লেখা পাওয়া যায়নি।</p>';return}
+  indexed.forEach(({a,i})=>{
+    const row=document.createElement('div');row.className='it';
+    const info=document.createElement('div');info.className='it-info';
+    const tt=document.createElement('div');tt.className='it-t';tt.textContent=a.t;
+    const meta=document.createElement('div');meta.className='it-meta';
+    const srcLabel=a.src==='db'?'Supabase ডাটাবেজ':(a.src==='1445'?'পরিচিতি ১৪৪৫':a.src==='1446'?'পরিচিতি ১৪৪৬':'নতুন সংযোজন');
+    meta.textContent=srcLabel+' · '+bn(a.x.length)+' অক্ষর';
+    info.append(tt,meta);
+
+    const acts=document.createElement('div');acts.className='it-acts';
+    const eb=document.createElement('button');eb.type='button';eb.textContent='সম্পাদনা';
+    eb.onclick=()=>{
+      editIdx=i;
+      $('formTitle').textContent='লেখা সম্পাদনা করুন';
+      $('sv').textContent='পরিবর্তন সংরক্ষণ';
+      $('cancelEdit').hidden=false;
+      $('at').value=a.t;$('ax').value=a.x;
+      scrollToCard('card-add');
+      setTimeout(()=>$('at').focus(),260);
+    };
+    const db=document.createElement('button');db.type='button';db.className='danger';db.textContent='মুছুন';
+    db.onclick=async()=>{
+      if(!confirm('"'+a.t+'" লেখাটি কি নিশ্চিতভাবে মুছে ফেলতে চান?'))return;
+      try{
+        if(dbOn()&&a.dbId!=null)await dbDel(a.dbId);
+        articles.splice(i,1);
+        LS.s('sm_articles_v2',articles);CK=null;
+        if(editIdx===i)resetForm();
+        renderAdminList();toast('লেখাটি মুছে ফেলা হয়েছে');
+      }catch(er){toast('ডাটাবেজ থেকে মোছা যায়নি। সংযোগ পরীক্ষা করুন।')}
+    };
+    acts.append(eb,db);
+    row.append(info,acts);
+    l.appendChild(row);
+  });
+  $('ds').textContent=dbMsg;
+}
+
+$('adm').onclick=()=>{closeSb();$('gate').hidden=false;$('ge').textContent='';$('pw').value='';$('pw').focus()};
+$('cx').onclick=()=>{$('gate').hidden=true};
+$('gate').onclick=e=>{if(e.target===$('gate'))$('gate').hidden=true};
+$('pw').oninput=()=>{$('ge').textContent=''};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    if(!$('gate').hidden)$('gate').hidden=true;
+    else if(!$('hall').hidden)$('hall').hidden=true;
+  }
+});
+
+function enterAdmin(){
+  const entered=$('pw').value;
+  if(sha256(entered)===CFG.pwHash){
+    $('gate').hidden=true;$('panel').hidden=false;
+    if(pbody)pbody.scrollTop=0;
+    setActiveTab('card-add');
+    $('ak').value=LS.g('sm_gemini_key','');
+    $('wk').value=CFG.workerUrl||'';
+    $('du').value=CFG.dbUrl||'';
+    $('dk').value=CFG.dbKey||'';
+    updateAiStatus();
+    renderAdminList();
+  }else{
+    $('ge').textContent='পাসওয়ার্ড সঠিক নয়';
+  }
+}
+$('go').onclick=enterAdmin;
+$('pw').addEventListener('keydown',e=>{if(e.key==='Enter')enterAdmin()});
+$('back').onclick=()=>{$('panel').hidden=true;resetForm()};
+$('cancelEdit').onclick=resetForm;
+$('af').oninput=renderAdminList;
+
+$('fl').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    let txt='';
+    if(/\.docx$/i.test(f.name)){
+      if(!window.mammoth){toast('ওয়ার্ড (.docx) ফাইল পড়তে ইন্টারনেট সংযোগ প্রয়োজন, অথবা .txt আপলোড করুন।');e.target.value='';return}
+      txt=(await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value;
+    }else{
+      txt=await f.text();
+    }
+    $('ax').value=txt.trim();
+    if(!$('at').value)$('at').value=f.name.replace(/\.\w+$/,'');
+    toast('ফাইলের লেখা সফলভাবে লোড হয়েছে! এখন সংরক্ষণ করুন।');
+  }catch(er){toast('ফাইলটি পড়া যায়নি। অনুগ্রহ করে সঠিক .docx বা .txt ফাইল দিন।')}
+  e.target.value='';
+};
+
+$('sv').onclick=async()=>{
+  const x=$('ax').value.trim();
+  const t=$('at').value.trim()||'নতুন লেখা';
+  if(!x){toast('অনুগ্রহ করে সীরাত মুবারকের লেখা দিন');return}
+  try{
+    if(editIdx>=0){
+      const curItem=articles[editIdx];
+      if(dbOn()){
+        if(curItem.dbId!=null)articles[editIdx]=await dbUpdate(curItem.dbId,t,x);
+        else articles[editIdx]=await dbAdd(t,x);
+      }else{
+        articles[editIdx]=Object.assign({},curItem,{t,x});
+      }
+      toast('লেখাটি সফলভাবে আপডেট হয়েছে');
+    }else{
+      const item=dbOn()?await dbAdd(t,x):{id:'local-'+Date.now(),t,x,src:'local'};
+      articles.push(item);
+      toast('নতুন লেখা সফলভাবে সংরক্ষিত হয়েছে');
+    }
+    LS.s('sm_articles_v2',articles);CK=null;
+    resetForm();renderAdminList();
+  }catch(e){
+    toast('ডাটাবেজে সংরক্ষণ করা যায়নি। Supabase সংযোগ ও টেবিল পরীক্ষা করুন।');
+  }
+};
+
+// JSON Backup Export & Import
+$('ex').onclick=()=>{
+  downloadBlob(new Blob([JSON.stringify(articles,null,2)],{type:'application/json'}),'seerat-backup.json');
+  toast('JSON ব্যাকআপ ডাউনলোড হয়েছে');
+};
+$('im').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    const j=JSON.parse(await f.text());
+    if(!Array.isArray(j))throw 0;
+    let added=0;
+    for(const v of j){
+      if(v&&v.x){
+        const t=v.t||'নতুন লেখা';
+        const item=dbOn()?await dbAdd(t,v.x):{id:'imp-'+Date.now()+'-'+added,t,x:v.x,src:'local'};
+        articles.push(item);added++;
+      }
+    }
+    LS.s('sm_articles_v2',articles);CK=null;
+    renderAdminList();toast(bn(added)+'টি লেখা ব্যাকআপ থেকে যোগ হয়েছে');
+  }catch(er){toast('সঠিক JSON ব্যাকআপ ফাইল নির্বাচন করুন')}
+  e.target.value='';
+};
+
+// Supabase SQL
+const SUPA_SQL=`create table if not exists public.articles (
+  id bigint generated by default as identity primary key,
+  title text not null,
+  body text not null,
+  created_at timestamptz default now()
+);
+alter table public.articles enable row level security;
+drop policy if exists "Public read articles" on public.articles;
+drop policy if exists "Allow insert articles" on public.articles;
+drop policy if exists "Allow update articles" on public.articles;
+drop policy if exists "Allow delete articles" on public.articles;
+create policy "Public read articles" on public.articles for select using (true);
+create policy "Allow insert articles" on public.articles for insert with check (true);
+create policy "Allow update articles" on public.articles for update using (true);
+create policy "Allow delete articles" on public.articles for delete using (true);`;
+
+$('copySql').onclick=async()=>{
+  try{await navigator.clipboard.writeText(SUPA_SQL);toast('Supabase SQL কোড কপি হয়েছে!')}
+  catch(e){prompt('নিচের SQL কোডটি কপি করুন:',SUPA_SQL)}
+};
+
+$('dt').onclick=async()=>{
+  CFG.dbUrl=$('du').value.trim().replace(/\/+$/,'').replace(/\/rest\/v1$/,'');
+  CFG.dbKey=$('dk').value.trim();
+  $('du').value=CFG.dbUrl;
+  LS.s('sm_cfg_v2',CFG);
+  $('ds').textContent='সংযোগ পরীক্ষা চলছে…';
+  await syncDb();
+  renderAdminList();
+  toast('ডাটাবেজ সংযোগ পরীক্ষা সম্পন্ন হয়েছে');
+};
+
+$('seedDb').onclick=async()=>{
+  if(!dbOn()){toast('আগে Supabase URL ও কী দিয়ে সংযোগ করুন');return}
+  if(!confirm('বর্তমান সব লেখা ('+bn(articles.length)+'টি) Supabase ডাটাবেজে আপলোড করবেন?'))return;
+  try{
+    const existing=await dbList();
+    const existTitles=new Set(existing.map(a=>a.t.trim()));
+    let cnt=0;
+    for(const a of articles){
+      if(!existTitles.has(a.t.trim())){await dbAdd(a.t,a.x);cnt++}
+    }
+    await syncDb();renderAdminList();
+    toast(bn(cnt)+'টি নতুন লেখা ডাটাবেজে পাঠানো হয়েছে');
+  }catch(e){toast('ডাটাবেজে পাঠানো যায়নি। SQL টেবিল তৈরি করা আছে কি না দেখুন।')}
+};
+
+// Save & Test AI Connection
+$('saveAi').onclick=async()=>{
+  const wk=$('wk').value.trim().replace(/\/+$/,'');
+  const key=$('ak').value.trim();
+  CFG.workerUrl=wk;
+  $('wk').value=wk;
+  LS.s('sm_cfg_v2',CFG);
+  LS.s('sm_gemini_key',key);
+
+  if(!wk && !key){
+    updateAiStatus('কোনো Worker URL বা Gemini API কী দেওয়া হয়নি। এখন অফলাইন স্মার্ট মোডে চলছে।');
+    return;
+  }
+  updateAiStatus('AI সংযোগ পরীক্ষা চলছে…');
+  try{
+    let okText='';
+    const ctrl=new AbortController();
+    const timer=setTimeout(()=>ctrl.abort(),15000);
+    await streamGemini('শুধু "সংযোগ সফল" এই দুটি শব্দ লেখো।',[],c=>{okText+=c},ctrl.signal);
+    clearTimeout(timer);
+    if(okText.trim()){
+      updateAiStatus('সফল! Google Gemini AI সঠিকভাবে যুক্ত হয়েছে। এখন সব আর্টিকেল থেকে নিজের ভাষায় লাইভ উত্তর দেবে।');
+      toast('Gemini AI সংযোগ সফল হয়েছে!');
+    }else throw new Error('Empty');
+  }catch(e){
+    updateAiStatus('AI সংযোগ সফল হয়নি। আপনার Worker URL (বা GEMINI_API_KEY Secret) অথবা Gemini API কী সঠিক আছে কি না যাচাই করুন।');
+    toast('AI সংযোগ পরীক্ষা ব্যর্থ হয়েছে');
+  }
+};
+
+$('clearAi').onclick=()=>{
+  CFG.workerUrl='';$('wk').value='';$('ak').value='';
+  LS.s('sm_cfg_v2',CFG);LS.s('sm_gemini_key','');
+  updateAiStatus();
+  toast('অফলাইন স্মার্ট মোড চালু হয়েছে');
+};
+
+$('chPw').onclick=()=>{
+  const np=$('npw').value.trim();
+  if(np.length<3){toast('কমপক্ষে ৩ অক্ষরের পাসওয়ার্ড দিন');return}
+  CFG.pwHash=sha256(np);
+  LS.s('sm_cfg_v2',CFG);
+  $('npw').value='';
+  toast('পাসওয়ার্ড পরিবর্তন হয়েছে! পাবলিক সাইটের জন্য নতুন index.html ডাউনলোড করুন।');
+};
+
+// 1-Click Publish Updated index.html
+$('pubHtml').onclick=()=>{
+  try{
+    const clone=document.documentElement.cloneNode(true);
+    clone.removeAttribute('data-theme');
+    clone.removeAttribute('style');
+    const appEl=clone.querySelector('#app');if(appEl)appEl.className='';
+    ['#wrap','#hl','#lst','#hr','#ds','#ge','#cn','#aiStatus','#artCount'].forEach(sel=>{
+      const el=clone.querySelector(sel);if(el)el.textContent='';
+    });
+    ['#gate','#hall','#panel','#instApp'].forEach(sel=>{
+      const el=clone.querySelector(sel);if(el){el.setAttribute('hidden','');el.removeAttribute('style');}
+    });
+    const cloneNav=clone.querySelectorAll('#anav button[data-target]');
+    cloneNav.forEach((b,idx)=>b.classList.toggle('act',idx===0));
+    const toastEl=clone.querySelector('#toast');if(toastEl){toastEl.className='';toastEl.textContent=''}
+    clone.querySelectorAll('input,textarea').forEach(el=>{el.removeAttribute('value');if(el.tagName==='TEXTAREA')el.textContent=''});
+    const pubCfg={
+      dbUrl:CFG.dbUrl||'',
+      dbKey:CFG.dbKey||'',
+      workerUrl:CFG.workerUrl||'',
+      pwHash:CFG.pwHash||sha256('999')
+    };
+    const cfgEl=clone.querySelector('#cfg');
+    if(cfgEl)cfgEl.textContent=JSON.stringify(pubCfg).replace(/<\/script/gi,'<\\/script');
+    const cleanArts=articles.map((a,idx)=>({id:a.id||('art-'+(idx+1)),t:a.t,x:a.x,src:a.src||'1445'}));
+    const kbEl=clone.querySelector('#kb');
+    if(kbEl)kbEl.textContent=JSON.stringify(cleanArts).replace(/<\/script/gi,'<\\/script');
+
+    const finalHtml='<!doctype html>\n'+clone.outerHTML;
+    downloadBlob(new Blob([finalHtml],{type:'text/html;charset=utf-8'}),'index.html');
+    toast('আপডেটেড index.html ডাউনলোড হয়েছে! এখন Netlify-তে আপলোড করুন।');
+  }catch(er){
+    toast('HTML তৈরি করতে সমস্যা হয়েছে।');
+  }
+};
+
+// PWA Install Prompt & Service Worker
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault();
+  deferredPrompt=e;
+  const btn=$('instApp');if(btn)btn.hidden=false;
+});
+if($('instApp')){
+  $('instApp').onclick=async()=>{
+    if(!deferredPrompt)return;
+    deferredPrompt.prompt();
+    const res=await deferredPrompt.userChoice;
+    deferredPrompt=null;
+    $('instApp').hidden=true;
+    if(res&&res.outcome==='accepted')toast('অ্যাপটি আপনার ফোনে ইনস্টল হচ্ছে…');
+  };
+}
+if('serviceWorker' in navigator && /^https?:/.test(location.protocol)){
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(()=>{})});
+}
+
+// Auto-refresh Supabase articles silently when user returns to tab
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible' && dbOn())syncDb();
+});
+
+// Init
+welcome();renderH();syncDb();
+})();
+</script>
+</body>
+</html>

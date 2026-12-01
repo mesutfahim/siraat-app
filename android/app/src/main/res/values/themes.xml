@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SeeratApp" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/crimson_dark</item>
+        <item name="android:navigationBarColor">@color/crimson_dark</item>
+        <item name="android:windowBackground">@color/ivory_bg</item>
+    </style>
+</resources>
