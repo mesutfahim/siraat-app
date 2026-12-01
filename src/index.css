@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: 'Hind Siliguri', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --accent: #7A162E;
+  --accent-strong: #5C0E20;
+  --gold: #C89B3C;
+  --gold-soft: rgba(200, 155, 60, 0.42);
+  --canvas: #FAF6F0;
+  --surface: #FFFFFF;
+  --surface-alt: #F3ECE2;
+  --line: #E6D9C7;
+  --ink: #241216;
+  --muted: #6E545A;
+  --header-bg: linear-gradient(135deg, #4A0B1A 0%, #6E1428 55%, #8B1E3D 100%);
+  --btn-grad: linear-gradient(135deg, #5C0E20 0%, #7A162E 52%, #962140 100%);
+  --reading-fs: 17px;
+  color-scheme: light;
+}
+
+.dark {
+  --accent: #E0B25B;
+  --accent-strong: #F0C97A;
+  --gold: #E5B964;
+  --gold-soft: rgba(229, 185, 100, 0.36);
+  --canvas: #130A0D;
+  --surface: #1E1014;
+  --surface-alt: #180C10;
+  --line: #361F27;
+  --ink: #F6EEE8;
+  --muted: #BDA4AB;
+  --header-bg: linear-gradient(135deg, #280710 0%, #4A0E1E 55%, #65152A 100%);
+  --btn-grad: linear-gradient(135deg, #6E1428 0%, #8E1E3A 55%, #A42848 100%);
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dark body {
+  letter-spacing: 0.01em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.header-gradient {
+  background: var(--header-bg);
+}
+
+.btn-primary-gradient {
+  background: var(--btn-grad);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.reading-prose {
+  font-size: var(--reading-fs, 17px);
+  line-height: 1.82;
+}
+
+@keyframes typing-dot {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: scale(0.85);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.typing-dot {
+  animation: typing-dot 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.streaming-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  background-color: var(--accent);
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  animation: caret-blink 0.85s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot,
+  .streaming-caret {
+    animation: none;
+  }
+}

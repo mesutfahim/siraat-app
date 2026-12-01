@@ -1,0 +1,8 @@
+{
+  "name": "সীরাতে খলীফাতুল উমাম",
+  "description": "সাইয়্যিদুনা হযরত খ্বলীফাতুল উমাম আলাইহিস সালাম উনার সীরাত মুবারক ভিত্তিক অ্যান্ড্রয়েড অ্যাপ ও প্রশ্নোত্তর সহকারী",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
